@@ -13,6 +13,10 @@ All changes follow **Semantic Versioning** (`MAJOR.MINOR.PATCH`), matching our e
 
 ---
 
+## [v3.2.1] — 2026-12-19
+### Added
+- Added tasteful footer agency credit: **Powered by [James AI Solutions](https://jamesaisolutions.com)**
+
 ## [v3.2.0] — 2026-12-19
 ### Added
 - **4 Traditional Handmade / Folk Art Masterpieces (60 Total Unique Gallery Artworks!):**
