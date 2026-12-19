@@ -13,6 +13,14 @@ All changes follow **Semantic Versioning** (`MAJOR.MINOR.PATCH`), matching our e
 
 ---
 
+## [v3.0.0] — 2026-12-19
+### Added
+- **50+ Artwork Milestone Achieved!** Added **30 more ultra-HD Meta AI artworks** (40 total Meta AI `.webp` images + 13 studio/editorial visuals = **53 unique Gallery artworks**):
+  - **Deities:** Saraswati, Murugan, Durga Maa, Sri Rama Darbar, Bal Krishna, Nandi, Chamundeshwari Devi, Ayyappa Swamy, Ardhanarishvara, Narasimha Swamy, Dhanvantari, Annapoorneshwari
+  - **Sacred Bharat Temples:** Ram Mandir Ayodhya, Brihadeeswarar Thanjavur, Meenakshi Amman Madurai, Golden Temple Amritsar, Belur Chennakeshava, Murdeshwar Shiva, Rameswaram Corridor, Konark Sun Temple
+  - **Karnataka Nature & Pride:** Coorg Western Ghats, Jog Falls, Badami Cave Temples, Dancing Indian Peacock, Golden Backwaters
+  - **Traditional Families & Festivals:** Wedding Couple, South Indian Baby Pattu Pavadai, Diwali Diyas & Rangoli, Ugadi Kalash, Abhishekam Deepam
+
 ## [v2.1.0] — 2026-12-19
 ### Added
 - **10 ultra-HD Meta AI artworks** strictly focused on **Sanatana Dharma, sacred temples of Bharatadesha & traditional Indian families** (Tirupati Balaji, Ganesha, Jagannath Puri, Radha Krishna, Hanuman, Mahalakshmi, Hampi Stone Chariot, Mysuru Palace, Kashi Ganga Aarti, Traditional South Indian Family) — bringing live gallery to **23 unique artworks**
