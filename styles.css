@@ -1602,11 +1602,13 @@ dialog.lightbox::backdrop {
   width: 100%;
   display: block;
   object-fit: cover;
-  transition: transform 0.7s var(--ease-luxury);
+  filter: saturate(1.14) contrast(1.04) brightness(1.03);
+  transition: transform 0.7s var(--ease-luxury), filter 0.35s ease;
 }
 
 .gallery-piece:hover img {
   transform: scale(1.07);
+  filter: saturate(1.24) contrast(1.06) brightness(1.08);
 }
 
 .gallery-caption {

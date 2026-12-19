@@ -304,10 +304,10 @@
   const rainStage = document.getElementById('rain-stage');
   if (rainStage && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const rainImages = [
-      { src: 'assets/gallery-shiva.jpg', title: 'Cosmic Shiva UV Acrylic', cat: 'Devotional Art' },
-      { src: 'assets/gallery-lotus-triptych.jpg', title: 'Sacred Lotus 3-Panel Triptych', cat: 'Modern Canvas' },
-      { src: 'assets/gallery-mughal-royal.jpg', title: 'Royal Heritage Peacock Canvas', cat: 'Heritage Art' },
-      { src: 'assets/gallery-abstract-gold.jpg', title: 'Obsidian & Gold Fluid Acrylic', cat: 'Modern Abstract' },
+      { src: 'assets/sd-kedarnath-sunrise.jpg', title: 'Kedarnath Dham Golden Sunrise', cat: 'Sacred Temples' },
+      { src: 'assets/gallery-shiva.jpg', title: 'Cosmic Shiva UV Acrylic', cat: 'Sanatana Dharma' },
+      { src: 'assets/gallery-lotus-triptych.jpg', title: 'Sacred Lotus 3-Panel Triptych', cat: 'Temple & Nature Art' },
+      { src: 'assets/gallery-abstract-gold.jpg', title: 'Emerald & Molten Gold Fluid Acrylic', cat: 'Modern Home Decor' },
       { src: 'assets/gallery-tile-mural.jpg', title: 'UV Printed Ceramic Tile Mural', cat: 'Tile Printing' },
       { src: 'assets/gallery-carpet-art.jpg', title: 'Custom Ornamental Carpet Print', cat: 'Carpet Printing' },
       { src: 'assets/studio-pooja.jpg', title: 'Backlit Pooja Room Sanctuary', cat: 'Devotional Acrylic' },
