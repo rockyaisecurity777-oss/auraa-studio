@@ -170,6 +170,72 @@
     });
   });
 
+  /* ---------- Interactive Vastu & Divine Vibes Guide ---------- */
+  const VASTU_DATA = {
+    northeast: {
+      title: 'North-East (Ishanya) — Divine Grace & Peace',
+      desc: 'The holiest corner of any home or pooja room. Place serene, luminous devotional art that radiates clarity, spiritual calm, and morning positivity.',
+      art: 'Lord Shiva (Kedarnath), Tirupati Balaji, Jagannath, Sacred Lotus',
+      material: 'Glossy UV Acrylic + Warm Backlit LED Halo Frame',
+    },
+    north: {
+      title: 'North — Prosperity, Wealth & Career Flow',
+      desc: 'Ruled by Kubera & Lakshmi energy. Choose bright water, lotus, and golden abundance imagery to invite smooth financial growth and opportunities.',
+      art: 'Goddess Mahalakshmi, Flowing Lotus Pond, Gold-Leaf Triptych',
+      material: '3mm–5mm Glossy UV Acrylic with Brass Standoff Studs',
+    },
+    east: {
+      title: 'East — Health, Vitality & Rising Energy',
+      desc: 'Capture the first rays of Surya energy with uplifting temple sunrises, sacred nature, and harmonious dharmic scenes.',
+      art: 'Kedarnath Sunrise, Hampi Stone Chariot, Sri Rama Darbar',
+      material: 'Ultra View UV Canvas (Siddeshwara Antique Gold Frame)',
+    },
+    southwest: {
+      title: 'South-West — Family Stability & Bonding',
+      desc: 'The anchor zone of the home. Ideal for multi-generational family portraits, wedding memories, and grounded mountain or temple heritage art.',
+      art: 'Traditional Family Portrait, Wedding Canvas, 9-Tile Photo Wall',
+      material: 'Framed UV Canvas or Nail-Free Stickable Photo Tiles',
+    },
+    southeast: {
+      title: 'South-East (Agni) — Kitchen & Warm Vitality',
+      desc: 'Keep cooking and dining zones bright, spotless, and auspicious with waterproof, heat-safe botanical and Annapoorna-inspired tile art.',
+      art: 'Botanical Jasmine Tile Mural, Auspicious Rangoli & Deepam',
+      material: 'Direct MAXJET UV Printed Ceramic Backsplash Tiles',
+    },
+    entrance: {
+      title: 'Main Door / Entrance — Auspicious Welcome',
+      desc: 'Create an unmistakable divine first impression with a crisp Kannada or English name plate paired with Lord Ganesha blessings.',
+      art: 'Lord Ganesha Blessing, Layered Emerald & Gold Name Plate',
+      material: 'Weatherproof Layered Acrylic with Brass Studs / LED Halo',
+    },
+  };
+
+  const vastuBtns = document.querySelectorAll('.vastu-btn');
+  const vastuTitle = document.getElementById('vastu-title');
+  const vastuDesc = document.getElementById('vastu-desc');
+  const vastuArt = document.getElementById('vastu-art');
+  const vastuMat = document.getElementById('vastu-mat');
+  const vastuWa = document.getElementById('vastu-wa');
+
+  vastuBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const info = VASTU_DATA[btn.dataset.vastu];
+      if (!info) return;
+      vastuBtns.forEach((b) => b.classList.remove('is-active'));
+      btn.classList.add('is-active');
+      if (vastuTitle) vastuTitle.textContent = info.title;
+      if (vastuDesc) vastuDesc.textContent = info.desc;
+      if (vastuArt) vastuArt.textContent = info.art;
+      if (vastuMat) vastuMat.textContent = info.material;
+      if (vastuWa) {
+        const msg = encodeURIComponent(
+          `Namaste Auraa Studio! I am looking for Vastu-aligned wall art for: ${info.title}. Recommended: ${info.art} (${info.material}). Please share matching designs & free preview!`
+        );
+        vastuWa.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`;
+      }
+    });
+  });
+
   /* ---------- Gallery Multi-Select Pre-Order Tray -> WhatsApp ---------- */
   const selectedDesigns = new Map();
   const preorderTray = document.getElementById('preorder-tray');
@@ -368,6 +434,16 @@
   const rainStage = document.getElementById('rain-stage');
   if (rainStage && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const rainImages = [
+      { src: 'assets/meta-tirupati-balaji.webp', title: 'Sri Venkateswara (Tirupati Balaji)', cat: 'Sanatana Dharma' },
+      { src: 'assets/meta-ganesha.webp', title: 'Sri Maha Ganesha Lotus Throne', cat: 'Sanatana Dharma' },
+      { src: 'assets/meta-jagannath-puri.webp', title: 'Jagannath, Balabhadra & Subhadra', cat: 'Puri Dham' },
+      { src: 'assets/meta-radha-krishna.webp', title: 'Divine Radha Krishna Twilight', cat: 'Vrindavan Art' },
+      { src: 'assets/meta-hampi-chariot.webp', title: 'Hampi Stone Chariot Golden Hour', cat: 'Karnataka Heritage' },
+      { src: 'assets/meta-hanuman.webp', title: 'Sri Hanuman Himalayan Sunrise', cat: 'Sanatana Dharma' },
+      { src: 'assets/meta-mahalakshmi.webp', title: 'Sri Mahalakshmi Divine Lotus', cat: 'Sanatana Dharma' },
+      { src: 'assets/meta-mysuru-palace.webp', title: 'Mysuru Palace Royal Illumination', cat: 'Karnataka Heritage' },
+      { src: 'assets/meta-ganga-aarti.webp', title: 'Kashi Ganga Aarti', cat: 'Sacred Bharat' },
+      { src: 'assets/meta-traditional-family.webp', title: 'Traditional South Indian Family', cat: 'Family Portraits' },
       { src: 'assets/sd-kedarnath-sunrise.jpg', title: 'Kedarnath Dham Golden Sunrise', cat: 'Sacred Temples' },
       { src: 'assets/gallery-shiva.jpg', title: 'Cosmic Shiva UV Acrylic', cat: 'Sanatana Dharma' },
       { src: 'assets/gallery-lotus-triptych.jpg', title: 'Sacred Lotus 3-Panel Triptych', cat: 'Temple & Nature Art' },

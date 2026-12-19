@@ -1380,6 +1380,104 @@ dialog.lightbox::backdrop {
 }
 
 /* ==========================================================================
+   VASTU & DIVINE VIBES INTERACTIVE GUIDE
+   ========================================================================== */
+
+.vastu-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.vastu-dirs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+.vastu-btn {
+  padding: 0.95rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-gold);
+  background: rgba(11, 43, 34, 0.56);
+  color: var(--ivory-muted);
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.26s var(--ease-luxury);
+}
+
+.vastu-btn strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  color: var(--gold-200);
+}
+
+.vastu-btn small {
+  font-size: 0.76rem;
+  color: var(--ivory-dim);
+}
+
+.vastu-btn:hover {
+  border-color: var(--gold-300);
+  transform: translateY(-2px);
+}
+
+.vastu-btn.is-active {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.24), rgba(16, 79, 63, 0.85));
+  border-color: var(--gold-300);
+  box-shadow: 0 0 24px rgba(212, 175, 55, 0.22);
+}
+
+.vastu-card {
+  border-radius: var(--radius-lg);
+  padding: clamp(1.5rem, 3vw, 2.2rem);
+  background: linear-gradient(160deg, rgba(13, 47, 37, 0.9), rgba(5, 20, 16, 0.96));
+  border: 1px solid var(--border-gold-strong);
+  box-shadow: var(--shadow-gold);
+}
+
+.vastu-card h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.5vw, 1.95rem);
+  color: var(--gold-200);
+  margin-bottom: 0.55rem;
+}
+
+.vastu-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem;
+  margin: 1.15rem 0 1.4rem;
+}
+
+.vastu-meta div {
+  padding: 0.85rem 0.95rem;
+  border-radius: 12px;
+  background: rgba(4, 19, 15, 0.72);
+  border: 1px solid rgba(212, 175, 55, 0.18);
+}
+
+.vastu-meta span {
+  display: block;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold-400);
+  margin-bottom: 0.2rem;
+}
+
+.vastu-meta strong {
+  font-size: 0.9rem;
+  color: var(--ivory);
+}
+
+@media (max-width: 900px) {
+  .vastu-grid, .vastu-meta { grid-template-columns: 1fr; }
+}
+
+/* ==========================================================================
    POINT-WISE SERVICES, CUSTOM PROCESS & GALLERY PRE-ORDER TRAY
    ========================================================================== */
 

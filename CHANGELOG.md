@@ -13,6 +13,11 @@ All changes follow **Semantic Versioning** (`MAJOR.MINOR.PATCH`), matching our e
 
 ---
 
+## [v2.1.0] — 2026-12-19
+### Added
+- **10 ultra-HD Meta AI artworks** strictly focused on **Sanatana Dharma, sacred temples of Bharatadesha & traditional Indian families** (Tirupati Balaji, Ganesha, Jagannath Puri, Radha Krishna, Hanuman, Mahalakshmi, Hampi Stone Chariot, Mysuru Palace, Kashi Ganga Aarti, Traditional South Indian Family) — bringing live gallery to **23 unique artworks**
+- **Interactive Vastu & Divine Vibes Wall Guide (`#vastu`)** — direction-wise auspicious art + ideal MAXJET UV finish + one-click WhatsApp consultation link
+
 ## [v2.0.0] — 2026-12-19
 ### Added
 - Official **6-Petal Emerald & Gold Lotus Aura SVG logo** (`assets/auraa-lotus-logo.svg`) + browser favicon
