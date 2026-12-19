@@ -523,18 +523,56 @@
   const lbDesc = document.getElementById('lb-desc');
   const lbPrice = document.getElementById('lb-price');
   const lbWa = document.getElementById('lb-wa');
+  const lbMat = document.getElementById('lb-material');
+  const lbSize = document.getElementById('lb-size');
+  const lbFinish = document.getElementById('lb-finish');
+  const lbQty = document.getElementById('lb-qty');
+  const lbBulkTier = document.getElementById('lb-bulk-tier');
+
+  let activeLbTitle = '';
+  let activeLbCat = '';
+
+  const syncLbWhatsApp = () => {
+    if (!lbWa || !activeLbTitle) return;
+    const mat = lbMat?.value || 'UV Acrylic Print';
+    const size = lbSize?.value || '12 × 18"';
+    const finish = lbFinish?.value || 'Standard Finish';
+    const qty = Math.max(1, Number(lbQty?.value) || 1);
+
+    let tier = 'Retail Order • Free preview before printing';
+    if (qty >= 200) tier = '🏭 Factory Bulk Tier (200+ pcs) — Maximum Wholesale Rate!';
+    else if (qty >= 50) tier = '🏢 Wholesale Tier (50–199 pcs) — 25–30% Bulk Discount!';
+    else if (qty >= 10) tier = '🎁 Group / Event Tier (10–49 pcs) — 15–20% Bulk Discount!';
+    if (lbBulkTier) lbBulkTier.textContent = tier;
+
+    const msg = [
+      `Namaste Auraa Studio! I want to order / customize:`,
+      `• Artwork: ${activeLbTitle} (${activeLbCat})`,
+      `• Material: ${mat}`,
+      `• Size: ${size}`,
+      `• Finish / Frame: ${finish}`,
+      `• Quantity: ${qty} pc${qty === 1 ? '' : 's'}${qty >= 10 ? ' (BULK QUOTE)' : ''}`,
+      'Please share exact quote & free preview.',
+    ].join('\n');
+    lbWa.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+  };
+
+  [lbMat, lbSize, lbFinish, lbQty].forEach((el) => {
+    if (el) el.addEventListener('change', syncLbWhatsApp);
+    if (el && el.tagName === 'INPUT') el.addEventListener('input', syncLbWhatsApp);
+  });
 
   function openGalleryLightbox(src, title, category) {
     if (!lightbox) return;
+    activeLbTitle = title;
+    activeLbCat = category;
     lbImg.src = src;
     lbImg.alt = title;
     lbTitle.textContent = title;
-    lbDesc.textContent = `${category} • Crafted in-house on our MAXJET Flatbed UV Printer, Jayanagar 3rd Block, Bengaluru.`;
+    lbDesc.textContent = `${category} • Choose your print material, size, finish & quantity (single or bulk 10–500+ pcs).`;
     lbPrice.textContent = '';
-    const msg = encodeURIComponent(
-      `Namaste Auraa Studio! I loved "${title}" (${category}) in your Gallery. Can you share options & preview details?`
-    );
-    lbWa.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`;
+    if (lbQty) lbQty.value = '1';
+    syncLbWhatsApp();
     lightbox.showModal();
   }
 

@@ -204,6 +204,22 @@
             <img src="assets/meta-kalamkari-tree.webp" alt="Traditional Andhra Kalamkari hand-painted Tree of Life textile art with swans and deer" loading="lazy">
             <figcaption class="gallery-caption"><span>Handmade Heritage • Andhra Kalamkari</span><strong>Kalamkari Tree of Life</strong></figcaption>
           </figure>
+          <figure class="gallery-piece" data-gcat="devotional heritage">
+            <img src="assets/meta-shrinathji-pichwai.webp" alt="Emerald and antique gold Shrinathji Pichwai painting with pink lotuses and cows" loading="lazy">
+            <figcaption class="gallery-caption"><span>Viral Bestseller • Pichwai Style</span><strong>Sri Shrinathji Emerald Pichwai</strong></figcaption>
+          </figure>
+          <figure class="gallery-piece" data-gcat="devotional modern">
+            <img src="assets/meta-adiyogi-shiva.webp" alt="Iconic Adiyogi Shiva bust against twilight saffron and sapphire sunrise sky" loading="lazy">
+            <figcaption class="gallery-caption"><span>South India Icon • Twilight Glow</span><strong>Adiyogi Shiva Sunrise</strong></figcaption>
+          </figure>
+          <figure class="gallery-piece" data-gcat="modern heritage">
+            <img src="assets/meta-vastu-waterfall.webp" alt="Vastu abundance cascading waterfall flowing into emerald pool at golden sunrise" loading="lazy">
+            <figcaption class="gallery-caption"><span>Vastu Bestseller • Abundance Flow</span><strong>Golden Sunrise Waterfall</strong></figcaption>
+          </figure>
+          <figure class="gallery-piece" data-gcat="devotional modern corporate">
+            <img src="assets/meta-om-mandala.webp" alt="Minimalist golden sacred Om mandala on deep emerald marble texture" loading="lazy">
+            <figcaption class="gallery-caption"><span>Bulk Return Gift Favorite</span><strong>Sacred Gold Om Mandala</strong></figcaption>
+          </figure>
           <figure class="gallery-piece" data-gcat="devotional">
             <img src="assets/meta-radha-krishna.webp" alt="Radha Krishna under blooming kadamba tree in Vrindavan at golden twilight" loading="lazy">
             <figcaption class="gallery-caption"><span>Sanatana Dharma • Vrindavan</span><strong>Divine Radha Krishna Twilight</strong></figcaption>
@@ -1045,16 +1061,56 @@
     <span>WhatsApp Order</span>
   </a>
 
-  <!-- Product Lightbox Modal -->
+  <!-- Product Lightbox Modal with Print / Size / Bulk-Qty Customizer -->
   <dialog id="product-lightbox" class="lightbox" aria-labelledby="lb-title">
     <button class="lightbox-close" type="button" aria-label="Close preview">×</button>
     <img id="lb-img" class="lightbox-img" src="" alt="">
     <div class="lightbox-body">
-      <h3 id="lb-title" class="product-title" style="font-size:1.5rem;"></h3>
-      <p id="lb-desc" style="color:var(--ivory-muted);margin:0.4rem 0 1rem;"></p>
+      <h3 id="lb-title" class="product-title" style="font-size:1.45rem;"></h3>
+      <p id="lb-desc" style="color:var(--ivory-muted);margin:0.35rem 0 0.9rem;font-size:0.88rem;"></p>
+
+      <div id="lb-customizer" class="lb-customizer">
+        <div>
+          <label for="lb-material">Print Material</label>
+          <select id="lb-material" class="control" style="padding:0.55rem 0.7rem;font-size:0.84rem;">
+            <option value="UV Acrylic Print (Glossy)">UV Acrylic Print</option>
+            <option value="Framed UV Canvas">Framed UV Canvas</option>
+            <option value="Stickable Photo Tiles">Stickable Photo Tiles</option>
+            <option value="Ceramic Tile Print">Ceramic Tile Print</option>
+            <option value="Custom Carpet Print">Custom Carpet Print</option>
+          </select>
+        </div>
+        <div>
+          <label for="lb-size">Size</label>
+          <select id="lb-size" class="control" style="padding:0.55rem 0.7rem;font-size:0.84rem;">
+            <option value='8 × 12"'>8 × 12"</option>
+            <option value='12 × 18"' selected>12 × 18"</option>
+            <option value='18 × 24"'>18 × 24"</option>
+            <option value='24 × 36"'>24 × 36"</option>
+            <option value='36 × 48"'>36 × 48"</option>
+            <option value="Custom Size">Custom Size</option>
+          </select>
+        </div>
+        <div>
+          <label for="lb-finish">Finish / Frame</label>
+          <select id="lb-finish" class="control" style="padding:0.55rem 0.7rem;font-size:0.84rem;">
+            <option value="Standard Finish">Standard Finish</option>
+            <option value="Siddeshwara Gold Frame">Siddeshwara Gold Frame</option>
+            <option value="Floating Brass Studs">Floating Brass Studs</option>
+            <option value="LED Backlit Halo Frame">LED Backlit Halo</option>
+          </select>
+        </div>
+        <div>
+          <label for="lb-qty">Qty (Bulk 10+/50+/200+)</label>
+          <input id="lb-qty" class="control" type="number" min="1" max="5000" value="1" style="padding:0.55rem 0.7rem;font-size:0.84rem;">
+        </div>
+      </div>
+
+      <div id="lb-bulk-tier" style="font-size:0.78rem;color:#8ee8b3;margin:0.55rem 0 0.9rem;min-height:1.1em;"></div>
+
       <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
-        <strong id="lb-price" style="font-size:1.3rem;color:var(--gold-300);"></strong>
-        <a id="lb-wa" class="btn btn-whatsapp" href="#" target="_blank" rel="noopener">Order on WhatsApp →</a>
+        <strong id="lb-price" style="font-size:1.25rem;color:var(--gold-300);"></strong>
+        <a id="lb-wa" class="btn btn-whatsapp" href="#" target="_blank" rel="noopener">Order / Bulk Quote on WhatsApp →</a>
       </div>
     </div>
   </dialog>

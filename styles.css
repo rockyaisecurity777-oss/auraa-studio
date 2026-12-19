@@ -1353,6 +1353,25 @@ dialog.lightbox::backdrop {
   padding: 1.4rem 1.6rem;
 }
 
+.lb-customizer {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.lb-customizer label {
+  display: block;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold-300);
+  margin-bottom: 0.25rem;
+}
+
+@media (max-width: 560px) {
+  .lb-customizer { grid-template-columns: 1fr; }
+}
+
 .lightbox-close {
   position: absolute;
   top: 12px;

@@ -13,6 +13,13 @@ All changes follow **Semantic Versioning** (`MAJOR.MINOR.PATCH`), matching our e
 
 ---
 
+## [v3.3.0] — 2026-12-19
+### Added
+- **Interactive Gallery Print / Size / Finish / Bulk-Qty Customizer** inside the Lightbox (`1` to `5000+` pcs with automatic `10+` / `50+` / `200+` wholesale discount badges → WhatsApp order)
+- **Organized Google Drive Master Library** (`My Drive/AURAA_STUDIO_MASTER_COLLECTIONS/` — 72 files across 8 category folders)
+- **4 Viral Amazon/Flipkart Bestsellers (64 Total Unique Gallery Artworks!):** `Sri Shrinathji Emerald Pichwai`, `Adiyogi Shiva Sunrise`, `Golden Sunrise Vastu Waterfall`, `Sacred Gold Om Mandala`
+- Added `ops/MASS_BULK_AND_CATALOG_MASTER_PLAN.md` (8 bulk buyer personas, MOQ tiers & ready outreach scripts)
+
 ## [v3.2.1] — 2026-12-19
 ### Added
 - Added tasteful footer agency credit: **Powered by [James AI Solutions](https://jamesaisolutions.com)**
