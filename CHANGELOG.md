@@ -13,6 +13,16 @@ All changes follow **Semantic Versioning** (`MAJOR.MINOR.PATCH`), matching our e
 
 ---
 
+## [v3.1.0] — 2026-12-19
+### Fixed
+- **Verified Authentic Puri Jagannath Triad Iconography:** Replaced `meta-jagannath-puri.webp` with exact Ratna Simhasana heritage left-to-right order (**LEFT:** Lord Balabhadra white • **CENTER:** Goddess Subhadra golden-yellow • **RIGHT:** Lord Jagannath jet-black with circular white eyes & crescent smile, Puri shikhara behind)
+
+### Added
+- **Amazon/Flipkart #1 Bestseller:** `7 Running White Horses (Vastu Sunrise)` (visually verified exact count = 7!)
+- **Traditional Handmade / Folk Styles:** `Pichwai Kamadhenu & Sacred Lotus` + `Madhubani Peacocks & Tree of Life`
+- Total unique Gallery artworks: **56**
+- Added `ops/SEASONAL_SALES_AND_BESTSELLER_RESEARCH.md` (Amazon/Flipkart benchmarks, mandatory iconography QA checklist, Karnataka seasonal revenue calendar, MAXJET daily batching)
+
 ## [v3.0.0] — 2026-12-19
 ### Added
 - **50+ Artwork Milestone Achieved!** Added **30 more ultra-HD Meta AI artworks** (40 total Meta AI `.webp` images + 13 studio/editorial visuals = **53 unique Gallery artworks**):

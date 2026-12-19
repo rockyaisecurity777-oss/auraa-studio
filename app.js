@@ -436,7 +436,10 @@
     const rainImages = [
       { src: 'assets/meta-tirupati-balaji.webp', title: 'Sri Venkateswara (Tirupati Balaji)', cat: 'Sanatana Dharma' },
       { src: 'assets/meta-ganesha.webp', title: 'Sri Maha Ganesha Lotus Throne', cat: 'Sanatana Dharma' },
-      { src: 'assets/meta-jagannath-puri.webp', title: 'Jagannath, Balabhadra & Subhadra', cat: 'Puri Dham' },
+      { src: 'assets/meta-jagannath-puri.webp', title: 'Balabhadra, Subhadra & Jagannath (Verified Puri Order)', cat: 'Puri Dham' },
+      { src: 'assets/meta-7-horses-vastu.webp', title: '7 Running White Horses (Vastu Sunrise)', cat: 'Bestseller' },
+      { src: 'assets/meta-pichwai-kamadhenu.webp', title: 'Pichwai Kamadhenu & Sacred Lotus', cat: 'Traditional Art' },
+      { src: 'assets/meta-madhubani-peacock.webp', title: 'Madhubani Peacocks & Tree of Life', cat: 'Folk Heritage' },
       { src: 'assets/meta-radha-krishna.webp', title: 'Divine Radha Krishna Twilight', cat: 'Vrindavan Art' },
       { src: 'assets/meta-hampi-chariot.webp', title: 'Hampi Stone Chariot Golden Hour', cat: 'Karnataka Heritage' },
       { src: 'assets/meta-hanuman.webp', title: 'Sri Hanuman Himalayan Sunrise', cat: 'Sanatana Dharma' },
