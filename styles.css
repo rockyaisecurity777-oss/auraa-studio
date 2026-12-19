@@ -1380,6 +1380,184 @@ dialog.lightbox::backdrop {
 }
 
 /* ==========================================================================
+   POINT-WISE SERVICES, CUSTOM PROCESS & GALLERY PRE-ORDER TRAY
+   ========================================================================== */
+
+.brand-mark img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 50%;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.05rem;
+}
+
+.service-point {
+  display: flex;
+  gap: 0.95rem;
+  align-items: flex-start;
+  padding: 1.2rem 1.25rem;
+  border-radius: var(--radius-md);
+  background: linear-gradient(155deg, rgba(13, 47, 37, 0.78), rgba(6, 22, 17, 0.94));
+  border: 1px solid var(--border-gold);
+  transition: transform 0.28s var(--ease-luxury), border-color 0.28s ease;
+}
+
+.service-point:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold-300);
+}
+
+.service-num {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--emerald-950);
+  background: linear-gradient(135deg, var(--gold-200), var(--gold-500));
+  box-shadow: 0 0 18px rgba(212, 175, 55, 0.25);
+}
+
+.service-point h3 {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  color: var(--gold-200);
+  margin-bottom: 0.25rem;
+}
+
+.service-point p {
+  font-size: 0.86rem;
+  color: var(--ivory-muted);
+}
+
+.steps-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2.2rem;
+}
+
+.step-card {
+  padding: 1.25rem;
+  border-radius: var(--radius-md);
+  background: rgba(9, 34, 27, 0.72);
+  border: 1px dashed rgba(212, 175, 55, 0.36);
+  text-align: center;
+}
+
+.step-card strong {
+  display: block;
+  color: var(--gold-300);
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 0.35rem;
+}
+
+.step-card h4 {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--ivory);
+  margin-bottom: 0.25rem;
+}
+
+.step-card p {
+  font-size: 0.82rem;
+  color: var(--ivory-muted);
+}
+
+/* Gallery Select Toggle Pill */
+.gallery-select-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 4;
+  padding: 0.34rem 0.78rem;
+  border-radius: 999px;
+  border: 1px solid rgba(235, 208, 130, 0.65);
+  background: rgba(4, 19, 15, 0.84);
+  color: var(--gold-200);
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  transition: all 0.22s ease;
+}
+
+.gallery-select-btn:hover {
+  background: rgba(212, 175, 55, 0.25);
+}
+
+.gallery-piece.is-selected {
+  border-color: #25d366;
+  box-shadow: 0 0 0 2px rgba(37, 211, 102, 0.45), 0 20px 44px rgba(0, 0, 0, 0.52);
+}
+
+.gallery-piece.is-selected .gallery-select-btn {
+  background: #25d366;
+  color: #03150e;
+  border-color: #25d366;
+}
+
+/* Floating Pre-Order Selection Tray */
+.preorder-tray {
+  position: fixed;
+  left: 50%;
+  bottom: 20px;
+  transform: translate(-50%, 150%);
+  z-index: 930;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.72rem 1rem 0.72rem 1.25rem;
+  border-radius: 999px;
+  background: rgba(5, 22, 17, 0.95);
+  border: 1px solid var(--gold-400);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.65), 0 0 24px rgba(212, 175, 55, 0.22);
+  backdrop-filter: blur(14px);
+  transition: transform 0.35s var(--ease-luxury);
+  max-width: calc(100vw - 2rem);
+}
+
+.preorder-tray.is-visible {
+  transform: translate(-50%, 0);
+}
+
+.preorder-tray strong {
+  color: var(--gold-200);
+  font-size: 0.88rem;
+  white-space: nowrap;
+}
+
+.tray-clear {
+  background: transparent;
+  border: none;
+  color: var(--ivory-dim);
+  font-size: 0.8rem;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .steps-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 560px) {
+  .steps-strip { grid-template-columns: 1fr; }
+  .preorder-tray { left: 12px; right: 12px; transform: translate(0, 150%); justify-content: space-between; }
+  .preorder-tray.is-visible { transform: translate(0, 0); }
+}
+
+/* ==========================================================================
    3D UNIVERSE HERO + RAINDROP PHOTO CASCADE + PURE INSPIRATION GALLERY
    ========================================================================== */
 

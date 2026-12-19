@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="auraaLogoTitle">
+  <title id="auraaLogoTitle">AURAA STUDIO — 6-Petal Emerald &amp; Gold Lotus Aura Logo</title>
+  <defs>
+    <radialGradient id="auraGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#d4af37" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#04130f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6e7b8"/>
+      <stop offset="48%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#a8811c"/>
+    </linearGradient>
+    <linearGradient id="emeraldPetal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#0f766e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#062c22" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft radial aura behind lotus -->
+  <circle cx="64" cy="64" r="60" fill="url(#auraGlow)"/>
+  <!-- Outer sacred ring -->
+  <circle cx="64" cy="64" r="54" fill="#062018" stroke="url(#goldGrad)" stroke-width="2.2"/>
+  <circle cx="64" cy="64" r="47" fill="none" stroke="url(#goldGrad)" stroke-width="0.9" stroke-dasharray="3 4" opacity="0.65"/>
+
+  <!-- 6-Petal Lotus Aura -->
+  <g transform="translate(64 68)">
+    <!-- Center upright petal -->
+    <path d="M0 -42 C11 -26 12 -10 0 0 C-12 -10 -11 -26 0 -42 Z" fill="url(#emeraldPetal)" stroke="url(#goldGrad)" stroke-width="2"/>
+    <!-- Inner left & right petals -->
+    <path d="M0 0 C-14 -8 -26 -20 -26 -35 C-12 -30 -3 -16 0 0 Z" fill="url(#emeraldPetal)" stroke="url(#goldGrad)" stroke-width="2"/>
+    <path d="M0 0 C14 -8 26 -20 26 -35 C12 -30 3 -16 0 0 Z" fill="url(#emeraldPetal)" stroke="url(#goldGrad)" stroke-width="2"/>
+    <!-- Outer left & right petals -->
+    <path d="M0 2 C-18 0 -34 -8 -40 -22 C-26 -22 -12 -12 0 2 Z" fill="url(#emeraldPetal)" stroke="url(#goldGrad)" stroke-width="1.9"/>
+    <path d="M0 2 C18 0 34 -8 40 -22 C26 -22 12 -12 0 2 Z" fill="url(#emeraldPetal)" stroke="url(#goldGrad)" stroke-width="1.9"/>
+    <!-- Bottom golden crown petal base -->
+    <path d="M-28 11 Q0 23 28 11 Q12 15 0 10 Q-12 15 -28 11 Z" fill="url(#goldGrad)" opacity="0.92"/>
+  </g>
+
+  <!-- Central divine bindu dot -->
+  <circle cx="64" cy="20" r="3" fill="#f6e7b8"/>
+  <circle cx="64" cy="70" r="4.2" fill="url(#goldGrad)"/>
+</svg>

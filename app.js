@@ -170,6 +170,70 @@
     });
   });
 
+  /* ---------- Gallery Multi-Select Pre-Order Tray -> WhatsApp ---------- */
+  const selectedDesigns = new Map();
+  const preorderTray = document.getElementById('preorder-tray');
+  const trayCount = document.getElementById('tray-count');
+  const trayWa = document.getElementById('tray-wa');
+  const trayClear = document.getElementById('tray-clear');
+
+  const syncPreorderTray = () => {
+    if (!preorderTray || !trayCount || !trayWa) return;
+    const count = selectedDesigns.size;
+    preorderTray.classList.toggle('is-visible', count > 0);
+    trayCount.textContent = `${count} Design${count === 1 ? '' : 's'} Selected`;
+    if (count > 0) {
+      const list = Array.from(selectedDesigns.values())
+        .map((item, i) => `${i + 1}. ${item.title} (${item.cat})`)
+        .join('\n');
+      const msg = [
+        'Namaste Auraa Studio! I selected these designs from your Gallery to pre-order / customize:',
+        '',
+        list,
+        '',
+        'Please share sizes, customization options & preview details.',
+      ].join('\n');
+      trayWa.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+    }
+  };
+
+  document.querySelectorAll('.gallery-piece').forEach((piece, idx) => {
+    const title = piece.querySelector('strong')?.textContent || `Design ${idx + 1}`;
+    const cat = piece.querySelector('span')?.textContent || 'Gallery';
+    const selBtn = document.createElement('button');
+    selBtn.type = 'button';
+    selBtn.className = 'gallery-select-btn';
+    selBtn.textContent = '+ Select';
+    selBtn.setAttribute('aria-label', `Select ${title} for pre-order`);
+    selBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const key = `${idx}-${title}`;
+      if (selectedDesigns.has(key)) {
+        selectedDesigns.delete(key);
+        piece.classList.remove('is-selected');
+        selBtn.textContent = '+ Select';
+      } else {
+        selectedDesigns.set(key, { title, cat });
+        piece.classList.add('is-selected');
+        selBtn.textContent = '✓ Selected';
+      }
+      syncPreorderTray();
+    });
+    piece.appendChild(selBtn);
+  });
+
+  if (trayClear) {
+    trayClear.addEventListener('click', () => {
+      selectedDesigns.clear();
+      document.querySelectorAll('.gallery-piece.is-selected').forEach((p) => {
+        p.classList.remove('is-selected');
+        const b = p.querySelector('.gallery-select-btn');
+        if (b) b.textContent = '+ Select';
+      });
+      syncPreorderTray();
+    });
+  }
+
   /* ---------- Pure Zero-Price Gallery Filter Tabs ---------- */
   const galleryFilterBtns = document.querySelectorAll('.gallery-filter-btn');
   const galleryPieces = document.querySelectorAll('.gallery-piece');

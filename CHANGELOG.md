@@ -1,0 +1,40 @@
+# AURAA STUDIO — Changelog & Semantic Versioning
+
+All changes follow **Semantic Versioning** (`MAJOR.MINOR.PATCH`), matching our enterprise GitHub release standard.
+
+## Standard Naming Convention
+- **Official Brand Name:** `AURAA STUDIO` (double `A`, single `STUDIO` — never `AURA` or `AURAA STUDIO STUDIO`)
+- **Kannada Brand Name:** `ಔರಾ ಸ್ಟುಡಿಯೋ`
+- **Instagram Handle:** `@auraa_studio_bengaluru`
+- **Recommended Domain:** `auraastudio.in` (fallback: `auraastudio.co.in` / `auraastudioblr.in`)
+- **Recommended Email:** `hello@auraastudio.in` (after domain setup) or `auraastudio.bengaluru@gmail.com`
+- **WhatsApp Business:** `+91 91642 54411`
+- **GitHub Repository:** `rockyaisecurity777-oss/auraa-studio`
+
+---
+
+## [v2.0.0] — 2026-12-19
+### Added
+- Official **6-Petal Emerald & Gold Lotus Aura SVG logo** (`assets/auraa-lotus-logo.svg`) + browser favicon
+- **Point-wise Services Showcase** (10 complete studio services + 4-step custom order workflow)
+- **Gallery Multi-Select Pre-Order Tray** — visitors tap `+ Select` on any artworks and send the full custom wishlist straight to WhatsApp (`+91 91642 54411`)
+- **Cloudflare Pages / Workers Assets compatibility** (`_headers`, `_redirects`, `wrangler.jsonc`, `ops/CLOUDFLARE_DOMAIN_AND_LAUNCH_CHECKLIST.md`)
+- Full `v2.0.0` semantic version tag
+
+## [v1.2.0] — 2026-12-19
+### Added
+- **3D Universe Warp Starfield + Shooting Comets** hero background
+- **3D Tumbling Raindrop Photo Cascade** with clickable preview cards
+- **Pure Zero-Price Inspiration Gallery** (`#gallery`) focused strictly on **Sanatana Dharma, sacred temples of Bharatadesha, nature, traditional families, and Auraa Studio services**
+- `Kedarnath Dham Golden Sunrise` artwork + 55-prompt free Meta AI pack
+
+## [v1.1.0] — 2026-12-19
+### Added
+- Studio Showcase mosaic & 4 verified `@auraa_studio_bengaluru` Instagram Reel cards
+- Interactive Google Maps Jayanagar 3rd Block pin + `LocalBusiness` JSON-LD SEO schema
+- `robots.txt` + `sitemap.xml`
+- Enterprise Ops Suite (`ops/AURAA_STUDIO_Master_Operations_Tracker.csv`, Profit Model, 24/7 WhatsApp & Maps Playbook)
+
+## [v1.0.0] — 2026-12-19
+### Added
+- Initial launch website for AURAA STUDIO Bengaluru with EN/ಕನ್ನಡ toggle, Live Size & Price Calculator, UV Gloss vs. Matte Canvas slider, and Corporate B2B rate card
