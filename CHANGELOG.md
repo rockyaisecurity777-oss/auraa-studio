@@ -13,6 +13,15 @@ All changes follow **Semantic Versioning** (`MAJOR.MINOR.PATCH`), matching our e
 
 ---
 
+## [v3.2.0] — 2026-12-19
+### Added
+- **4 Traditional Handmade / Folk Art Masterpieces (60 Total Unique Gallery Artworks!):**
+  - `Odisha Pattachitra — Sacred Krishna Leela`
+  - `South Indian Tanjore Gold-Foil — Sri Lakshmi`
+  - `Maharashtra Warli Folk Art — Village Harvest Dance`
+  - `Andhra Kalamkari — Tree of Life`
+- Checked DNS for `auraastudio.in` (not yet registered/delegated; ready for zero-downtime Cloudflare Pages connection)
+
 ## [v3.1.0] — 2026-12-19
 ### Fixed
 - **Verified Authentic Puri Jagannath Triad Iconography:** Replaced `meta-jagannath-puri.webp` with exact Ratna Simhasana heritage left-to-right order (**LEFT:** Lord Balabhadra white • **CENTER:** Goddess Subhadra golden-yellow • **RIGHT:** Lord Jagannath jet-black with circular white eyes & crescent smile, Puri shikhara behind)
