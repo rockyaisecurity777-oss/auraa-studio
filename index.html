@@ -77,11 +77,11 @@
       </a>
 
       <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#gallery">Gallery</a>
         <a href="#studio-showcase">Studio</a>
         <a href="#collections">Collections</a>
         <a href="#calculator">Price Calculator</a>
         <a href="#uv-tech">MAXJET UV</a>
-        <a href="#corporate">B2B</a>
         <a href="#visit-us">Maps</a>
       </nav>
 
@@ -93,8 +93,12 @@
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero">
+    <!-- 3D Universe Starfield + Raindrop Photo Cascade Hero -->
+    <section class="hero hero-universe">
+      <canvas id="universe-canvas" aria-hidden="true"></canvas>
+      <div id="rain-stage" class="rain-stage" aria-label="Falling 3D artwork raindrops"></div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
       <div class="container hero-grid">
         <div>
           <div class="hero-pill">
@@ -109,33 +113,113 @@
           </p>
 
           <div class="hero-ctas">
+            <a class="btn btn-gold" href="#gallery">Explore Pure Gallery ✦</a>
             <a class="btn btn-whatsapp" href="https://wa.me/919164254411?text=Namaste%20Auraa%20Studio!%20I%20would%20like%20to%20order%20a%20custom%20UV%20print." target="_blank" rel="noopener">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.07c-.24.68-1.42 1.31-1.95 1.39-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.15-.2-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
               <span data-i18n="ctaOrder">Order on WhatsApp</span>
             </a>
-            <a class="btn btn-outline" href="#calculator" data-i18n="ctaCalc">Calculate Instant Price</a>
           </div>
 
           <div class="trust-row">
-            <span>Waterproof &amp; Scratch Resistant</span>
+            <span>Tap Any Falling Photo to Preview</span>
             <span>Free Preview Before Print</span>
             <span>Same-Street Custom Framing</span>
-            <span>All-Karnataka Delivery</span>
           </div>
+
+          <a href="#gallery" class="scroll-cue">↓ Scroll Into The Gallery</a>
         </div>
 
-        <div class="hero-visual">
+        <div class="hero-visual orbital-wrap">
+          <div class="orbital-ring" aria-hidden="true"></div>
+          <div class="orbital-ring ring-2" aria-hidden="true"></div>
           <div class="hero-frame">
             <img src="assets/hero-livingroom.jpg" alt="Luxury Bengaluru living room featuring Auraa Studio devotional UV canvas, glossy acrylic lotus print, and geometric gold triptych" width="1280" height="720" fetchpriority="high">
           </div>
           <div class="floating-badge top-left">
-            <strong>₹599</strong>
-            <small>8×12" Glossy Acrylic</small>
+            <strong>MAXJET UV</strong>
+            <small>In-House Flatbed Curing</small>
           </div>
           <div class="floating-badge bottom-right">
-            <strong>24–48 hrs</strong>
-            <small>Bengaluru Express Ready</small>
+            <strong>24/7 WhatsApp</strong>
+            <small>Instant Preview &amp; Order</small>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pure Zero-Price Visual Inspiration Gallery -->
+    <section id="gallery" class="gallery-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Pure Inspiration • Zero Prices</div>
+          <h2 class="section-title">The Auraa <span class="gold-text">Visual Gallery</span></h2>
+          <p class="section-lead">Browse styles across every taste — devotional, cosmic, royal heritage, modern abstract, photo tile walls, entrance name plates, ceramic tile murals, custom carpets &amp; corporate awards. Tap any piece for full-screen view.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter inspiration gallery">
+          <button class="filter-btn gallery-filter-btn is-active" data-gfilter="all" type="button">All Tastes</button>
+          <button class="filter-btn gallery-filter-btn" data-gfilter="devotional" type="button">Devotional</button>
+          <button class="filter-btn gallery-filter-btn" data-gfilter="modern" type="button">Modern &amp; Abstract</button>
+          <button class="filter-btn gallery-filter-btn" data-gfilter="heritage" type="button">Heritage &amp; Mughal</button>
+          <button class="filter-btn gallery-filter-btn" data-gfilter="photowall" type="button">Photo Walls</button>
+          <button class="filter-btn gallery-filter-btn" data-gfilter="surfaces" type="button">Tiles &amp; Carpet</button>
+          <button class="filter-btn gallery-filter-btn" data-gfilter="nameplate" type="button">Name Plates</button>
+          <button class="filter-btn gallery-filter-btn" data-gfilter="corporate" type="button">Corporate Awards</button>
+        </div>
+
+        <div class="gallery-masonry reveal">
+          <figure class="gallery-piece" data-gcat="devotional">
+            <img src="assets/gallery-shiva.jpg" alt="Cosmic Shiva inspired Himalayan meditation glossy UV acrylic print" loading="lazy">
+            <figcaption class="gallery-caption"><span>Devotional • UV Acrylic</span><strong>Cosmic Himalayan Meditation</strong></figcaption>
+          </figure>
+          <figure class="gallery-piece" data-gcat="modern">
+            <img src="assets/gallery-abstract-gold.jpg" alt="Emerald, obsidian and molten gold fluid marble UV acrylic art" loading="lazy">
+            <figcaption class="gallery-caption"><span>Modern Abstract • Acrylic</span><strong>Emerald &amp; Molten Gold Fluid</strong></figcaption>
+          </figure>
+          <figure class="gallery-piece" data-gcat="heritage">
+            <img src="assets/gallery-mughal-royal.jpg" alt="Royal Indian heritage courtyard canvas painting with peacocks" loading="lazy">
+            <figcaption class="gallery-caption"><span>Heritage • Gold Framed Canvas</span><strong>Royal Peacock Courtyard</strong></figcaption>
+          </figure>
+          <figure class="gallery-piece" data-gcat="devotional">
+            <img src="assets/studio-pooja.jpg" alt="Backlit Ganesha and Lakshmi devotional pooja room installation" loading="lazy">
+            <figcaption class="gallery-caption"><span>Pooja Room • Backlit Halo</span><strong>Sacred Teak &amp; Emerald Sanctuary</strong></figcaption>
+          </figure>
+          <figure class="gallery-piece" data-gcat="modern devotional">
+            <img src="assets/gallery-lotus-triptych.jpg" alt="3-panel white and gold lotus canvas triptych on emerald water" loading="lazy">
+            <figcaption class="gallery-caption"><span>3-Panel Triptych • UV Canvas</span><strong>Sacred Lotus Serenity</strong></figcaption>
+          </figure>
+          <figure class="gallery-piece" data-gcat="surfaces">
+            <img src="assets/gallery-tile-mural.jpg" alt="UV-printed botanical ceramic tile backsplash mural" loading="lazy">
+            <figcaption class="gallery-caption"><span>Ceramic Tile Printing</span><strong>Botanical Jasmine Backsplash</strong></figcaption>
+          </figure>
+          <figure class="gallery-piece" data-gcat="photowall">
+            <img src="assets/gallery-wall.jpg" alt="9-piece glossy nail-free family photo tile gallery wall" loading="lazy">
+            <figcaption class="gallery-caption"><span>Photo Walls • Nail-Free</span><strong>Modern 9-Tile Hallway Grid</strong></figcaption>
+          </figure>
+          <figure class="gallery-piece" data-gcat="surfaces">
+            <img src="assets/gallery-carpet-art.jpg" alt="Custom printed emerald and gold ornamental mandala carpet" loading="lazy">
+            <figcaption class="gallery-caption"><span>Custom Carpet Printing</span><strong>Emerald Mandala Area Carpet</strong></figcaption>
+          </figure>
+          <figure class="gallery-piece" data-gcat="nameplate">
+            <img src="assets/studio-nameplate.jpg" alt="Emerald and brushed gold layered acrylic door nameplate with brass standoffs" loading="lazy">
+            <figcaption class="gallery-caption"><span>Door Name Plates</span><strong>Emerald &amp; Brushed Gold Edition</strong></figcaption>
+          </figure>
+          <figure class="gallery-piece" data-gcat="corporate">
+            <img src="assets/studio-corporate.jpg" alt="Crystal clear UV-printed acrylic corporate trophies and walnut plaque" loading="lazy">
+            <figcaption class="gallery-caption"><span>Corporate Awards &amp; Trophies</span><strong>Beveled Acrylic &amp; Walnut</strong></figcaption>
+          </figure>
+          <figure class="gallery-piece" data-gcat="devotional modern">
+            <img src="assets/hero-livingroom.jpg" alt="Bengaluru living room gallery wall with devotional temple canvas and triptych" loading="lazy">
+            <figcaption class="gallery-caption"><span>Living Room Showcase</span><strong>Temple, Lotus &amp; Gold Triptych</strong></figcaption>
+          </figure>
+          <figure class="gallery-piece" data-gcat="surfaces">
+            <img src="assets/uv-process.jpg" alt="MAXJET UV LED flatbed printer curing ornamental art on rigid acrylic" loading="lazy">
+            <figcaption class="gallery-caption"><span>In-House Technology</span><strong>MAXJET UV LED Flatbed Craft</strong></figcaption>
+          </figure>
+          <figure class="gallery-piece" data-gcat="devotional photowall">
+            <img src="assets/auraa-launch-poster.jpg" alt="Jagannath UV canvas, Lakshmi acrylic and family photo tile collection" loading="lazy">
+            <figcaption class="gallery-caption"><span>Studio Signature</span><strong>Jagannath, Lakshmi &amp; Family Grid</strong></figcaption>
+          </figure>
         </div>
       </div>
     </section>

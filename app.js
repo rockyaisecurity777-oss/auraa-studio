@@ -170,6 +170,203 @@
     });
   });
 
+  /* ---------- Pure Zero-Price Gallery Filter Tabs ---------- */
+  const galleryFilterBtns = document.querySelectorAll('.gallery-filter-btn');
+  const galleryPieces = document.querySelectorAll('.gallery-piece');
+  galleryFilterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const cat = btn.dataset.gfilter;
+      galleryFilterBtns.forEach((b) => b.classList.remove('is-active'));
+      btn.classList.add('is-active');
+      galleryPieces.forEach((piece) => {
+        const match = cat === 'all' || piece.dataset.gcat.includes(cat);
+        piece.classList.toggle('is-hidden', !match);
+      });
+    });
+  });
+
+  /* ---------- 3D Universe Warp Starfield + Shooting Comets ---------- */
+  const uniCanvas = document.getElementById('universe-canvas');
+  if (uniCanvas && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const ctx = uniCanvas.getContext('2d');
+    let cw = 0;
+    let ch = 0;
+    let mx = 0;
+    let my = 0;
+
+    const sizeUni = () => {
+      cw = uniCanvas.width = uniCanvas.parentElement.offsetWidth || window.innerWidth;
+      ch = uniCanvas.height = uniCanvas.parentElement.offsetHeight || window.innerHeight;
+    };
+    sizeUni();
+    window.addEventListener('resize', sizeUni);
+
+    const heroEl = uniCanvas.parentElement;
+    heroEl.addEventListener('mousemove', (e) => {
+      const r = heroEl.getBoundingClientRect();
+      mx = ((e.clientX - r.left) / r.width - 0.5) * 2;
+      my = ((e.clientY - r.top) / r.height - 0.5) * 2;
+    });
+
+    const STAR_COUNT = 220;
+    const stars = Array.from({ length: STAR_COUNT }, () => ({
+      x: (Math.random() - 0.5) * 1800,
+      y: (Math.random() - 0.5) * 1200,
+      z: Math.random() * 1400 + 80,
+      color:
+        Math.random() > 0.72
+          ? '246, 231, 184'
+          : Math.random() > 0.45
+          ? '167, 243, 208'
+          : '219, 234, 254',
+    }));
+
+    const comets = [];
+    const spawnComet = () => {
+      comets.push({
+        x: Math.random() * cw * 0.9,
+        y: Math.random() * ch * 0.35,
+        vx: 7 + Math.random() * 5,
+        vy: 3.5 + Math.random() * 3,
+        life: 0,
+        maxLife: 48 + Math.random() * 26,
+      });
+    };
+    setInterval(() => {
+      if (comets.length < 3) spawnComet();
+    }, 2200);
+    spawnComet();
+
+    const tickUni = () => {
+      ctx.clearRect(0, 0, cw, ch);
+      const cx = cw * 0.5 - mx * 48;
+      const cy = ch * 0.5 - my * 36;
+
+      for (const s of stars) {
+        s.z -= 2.9;
+        if (s.z <= 20) {
+          s.x = (Math.random() - 0.5) * 1800;
+          s.y = (Math.random() - 0.5) * 1200;
+          s.z = 1400;
+        }
+        const k = 320 / s.z;
+        const sx = cx + s.x * k;
+        const sy = cy + s.y * k;
+        if (sx < -20 || sx > cw + 20 || sy < -20 || sy > ch + 20) continue;
+
+        const size = Math.max(0.55, (1 - s.z / 1400) * 3.1);
+        const alpha = Math.min(1, (1 - s.z / 1400) * 1.15);
+
+        ctx.beginPath();
+        ctx.arc(sx, sy, size, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(${s.color}, ${alpha})`;
+        ctx.fill();
+
+        if (size > 1.8) {
+          ctx.beginPath();
+          ctx.arc(sx, sy, size * 2.4, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(${s.color}, ${alpha * 0.16})`;
+          ctx.fill();
+        }
+      }
+
+      // Shooting golden comets
+      for (let i = comets.length - 1; i >= 0; i--) {
+        const c = comets[i];
+        c.x += c.vx;
+        c.y += c.vy;
+        c.life += 1;
+        const fade = 1 - c.life / c.maxLife;
+        const tailX = c.x - c.vx * 11;
+        const tailY = c.y - c.vy * 11;
+        const grad = ctx.createLinearGradient(tailX, tailY, c.x, c.y);
+        grad.addColorStop(0, 'rgba(212, 175, 55, 0)');
+        grad.addColorStop(1, `rgba(246, 231, 184, ${fade * 0.95})`);
+        ctx.strokeStyle = grad;
+        ctx.lineWidth = 2.2;
+        ctx.beginPath();
+        ctx.moveTo(tailX, tailY);
+        ctx.lineTo(c.x, c.y);
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.arc(c.x, c.y, 2.5, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255, 250, 224, ${fade})`;
+        ctx.fill();
+        if (c.life >= c.maxLife) comets.splice(i, 1);
+      }
+
+      requestAnimationFrame(tickUni);
+    };
+    tickUni();
+  }
+
+  /* ---------- 3D Raindrop Photo Cascade ---------- */
+  const rainStage = document.getElementById('rain-stage');
+  if (rainStage && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const rainImages = [
+      { src: 'assets/gallery-shiva.jpg', title: 'Cosmic Shiva UV Acrylic', cat: 'Devotional Art' },
+      { src: 'assets/gallery-lotus-triptych.jpg', title: 'Sacred Lotus 3-Panel Triptych', cat: 'Modern Canvas' },
+      { src: 'assets/gallery-mughal-royal.jpg', title: 'Royal Heritage Peacock Canvas', cat: 'Heritage Art' },
+      { src: 'assets/gallery-abstract-gold.jpg', title: 'Obsidian & Gold Fluid Acrylic', cat: 'Modern Abstract' },
+      { src: 'assets/gallery-tile-mural.jpg', title: 'UV Printed Ceramic Tile Mural', cat: 'Tile Printing' },
+      { src: 'assets/gallery-carpet-art.jpg', title: 'Custom Ornamental Carpet Print', cat: 'Carpet Printing' },
+      { src: 'assets/studio-pooja.jpg', title: 'Backlit Pooja Room Sanctuary', cat: 'Devotional Acrylic' },
+      { src: 'assets/studio-nameplate.jpg', title: 'Emerald & Gold Door Name Plate', cat: 'Name Plates' },
+      { src: 'assets/studio-corporate.jpg', title: 'Beveled Acrylic Corporate Awards', cat: 'Corporate B2B' },
+      { src: 'assets/gallery-wall.jpg', title: 'Nail-Free 9-Piece Photo Tile Wall', cat: 'Photo Tiles' },
+      { src: 'assets/hero-livingroom.jpg', title: 'Luxury Living Room Gallery Wall', cat: 'Signature Set' },
+      { src: 'assets/uv-process.jpg', title: 'MAXJET UV LED Live Curing', cat: 'In-House Studio' },
+      { src: 'assets/auraa-launch-poster.jpg', title: 'Jagannath, Lakshmi & Family Wall', cat: 'Auraa Launch' },
+    ];
+
+    const dropCount = window.innerWidth < 720 ? 9 : 16;
+    for (let i = 0; i < dropCount; i++) {
+      const item = rainImages[i % rainImages.length];
+      const drop = document.createElement('button');
+      drop.type = 'button';
+      drop.className = 'rain-drop';
+      drop.setAttribute('aria-label', `Preview ${item.title}`);
+
+      const leftPct = ((i + 0.5) / dropCount) * 96 + (Math.random() * 4 - 2);
+      const widthPx = Math.round(62 + Math.random() * 54);
+      const zPx = Math.round(-220 + Math.random() * 340);
+      const durSec = (8.5 + Math.random() * 7.5).toFixed(2);
+      const delaySec = (-Math.random() * 14).toFixed(2);
+      const driftPx = Math.round(-36 + Math.random() * 72);
+      const op = zPx < -90 ? 0.42 : zPx < 30 ? 0.68 : 0.9;
+      const blurPx = zPx < -120 ? '1.6px' : '0px';
+      const streakPx = Math.round(60 + Math.random() * 85);
+
+      drop.style.left = `${leftPct}%`;
+      drop.style.setProperty('--w', `${widthPx}px`);
+      drop.style.setProperty('--z', `${zPx}px`);
+      drop.style.setProperty('--dur', `${durSec}s`);
+      drop.style.setProperty('--delay', `${delaySec}s`);
+      drop.style.setProperty('--drift', `${driftPx}px`);
+      drop.style.setProperty('--op', `${op}`);
+      drop.style.setProperty('--blur', blurPx);
+      drop.style.setProperty('--streak', `${streakPx}px`);
+      drop.style.setProperty('--rx0', `${Math.round(12 + Math.random() * 24)}deg`);
+      drop.style.setProperty('--ry0', `${Math.round(-30 + Math.random() * 60)}deg`);
+      drop.style.setProperty('--rz0', `${Math.round(-12 + Math.random() * 24)}deg`);
+      drop.style.setProperty('--rx1', `${Math.round(-20 + Math.random() * 20)}deg`);
+      drop.style.setProperty('--ry1', `${Math.round(-28 + Math.random() * 56)}deg`);
+      drop.style.setProperty('--rz1', `${Math.round(-10 + Math.random() * 20)}deg`);
+      drop.style.setProperty('--rx2', `${Math.round(18 + Math.random() * 22)}deg`);
+      drop.style.setProperty('--ry2', `${Math.round(-32 + Math.random() * 64)}deg`);
+      drop.style.setProperty('--rz2', `${Math.round(-12 + Math.random() * 24)}deg`);
+
+      const img = document.createElement('img');
+      img.src = item.src;
+      img.alt = item.title;
+      img.loading = 'eager';
+      drop.appendChild(img);
+
+      drop.addEventListener('click', () => openGalleryLightbox(item.src, item.title, item.cat));
+      rainStage.appendChild(drop);
+    }
+  }
+
   /* ---------- Lightbox Modal (<dialog>) ---------- */
   const lightbox = document.getElementById('product-lightbox');
   const lbImg = document.getElementById('lb-img');
@@ -177,6 +374,29 @@
   const lbDesc = document.getElementById('lb-desc');
   const lbPrice = document.getElementById('lb-price');
   const lbWa = document.getElementById('lb-wa');
+
+  function openGalleryLightbox(src, title, category) {
+    if (!lightbox) return;
+    lbImg.src = src;
+    lbImg.alt = title;
+    lbTitle.textContent = title;
+    lbDesc.textContent = `${category} • Crafted in-house on our MAXJET Flatbed UV Printer, Jayanagar 3rd Block, Bengaluru.`;
+    lbPrice.textContent = '';
+    const msg = encodeURIComponent(
+      `Namaste Auraa Studio! I loved "${title}" (${category}) in your Gallery. Can you share options & preview details?`
+    );
+    lbWa.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`;
+    lightbox.showModal();
+  }
+
+  document.querySelectorAll('.gallery-piece').forEach((piece) => {
+    piece.addEventListener('click', () => {
+      const img = piece.querySelector('img');
+      const title = piece.querySelector('strong')?.textContent || 'Auraa Studio Artwork';
+      const cat = piece.querySelector('span')?.textContent || 'Gallery Inspiration';
+      openGalleryLightbox(img.src, title, cat);
+    });
+  });
 
   document.querySelectorAll('.product-media, [data-preview-btn]').forEach((trigger) => {
     trigger.addEventListener('click', () => {
