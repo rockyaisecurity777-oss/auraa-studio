@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURAA STUDIO | UV Canvas, Acrylic, Photo Tiles & Name Plates — Jayanagar, Bengaluru</title>
+  <meta name="description" content="Karnataka's premier UV printing studio in Jayanagar 3rd Block, Bengaluru. In-house MAXJET flatbed UV printer for custom God canvas prints, glossy acrylic photo prints, nail-free photo tiles, Kannada & English name plates, tiles, carpets & corporate awards.">
+  <meta property="og:title" content="AURAA STUDIO — Your Photo. Your God. Your Wall.">
+  <meta property="og:description" content="Premium UV Canvas, Acrylic, Photo Tiles, Name Plates & Carpet Prints from Jayanagar, Bengaluru. Delivery across Karnataka.">
+  <meta property="og:image" content="assets/hero-livingroom.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  <canvas id="gold-particles" aria-hidden="true"></canvas>
+
+  <!-- Announcement Ribbon -->
+  <div class="ribbon" aria-label="Studio highlights">
+    <div class="marquee-track">
+      <span>✦ Acrylic Prints starting ₹599</span>
+      <span>✦ In-House MAXJET Flatbed UV Printer</span>
+      <span>✦ Bengaluru Delivery in 24–48 Hours</span>
+      <span>✦ All-Karnataka Safe Courier in 3–5 Days</span>
+      <span>✦ Free Preview Before Printing</span>
+      <span>✦ Nail-Free Photo Tiles Set of 9 at ₹2,799</span>
+      <span>✦ Acrylic Prints starting ₹599</span>
+      <span>✦ In-House MAXJET Flatbed UV Printer</span>
+      <span>✦ Bengaluru Delivery in 24–48 Hours</span>
+      <span>✦ All-Karnataka Safe Courier in 3–5 Days</span>
+      <span>✦ Free Preview Before Printing</span>
+      <span>✦ Nail-Free Photo Tiles Set of 9 at ₹2,799</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Auraa Studio Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 3C9.5 6.8 9.5 11.2 12 15C14.5 11.2 14.5 6.8 12 3Z" stroke="#EBD082" stroke-width="1.5"/>
+            <path d="M12 15C8.2 14.8 5.2 12.2 4 8.5C7.4 9 10.2 11.3 12 15Z" stroke="#D4AF37" stroke-width="1.5"/>
+            <path d="M12 15C15.8 14.8 18.8 12.2 20 8.5C16.6 9 13.8 11.3 12 15Z" stroke="#D4AF37" stroke-width="1.5"/>
+            <path d="M5 17.5C8.5 19.8 15.5 19.8 19 17.5" stroke="#F6E7B8" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand-name">AURAA STUDIO</span>
+          <span class="brand-sub" style="display:block;">Jayanagar • Bengaluru</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#collections">Collections</a>
+        <a href="#calculator">Price Calculator</a>
+        <a href="#uv-tech">MAXJET UV Tech</a>
+        <a href="#corporate">Corporate B2B</a>
+        <a href="#partner">Framing Partner</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Toggle Kannada language">ಕನ್ನಡ</button>
+        <a class="btn btn-gold" href="#calculator">Get Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="heroPill">Now Launching • Jayanagar 3rd Block, Bengaluru</span>
+          </div>
+
+          <h1 data-i18n="heroTitle">Your Photo. <span class="gold-text">Your God.</span><br>Your Wall.</h1>
+
+          <p class="hero-lead" data-i18n="heroLead">
+            Museum-grade UV Canvas, crystal-clear Acrylic Prints, Nail-Free Photo Tiles, Name Plates, Tiles &amp; Carpet Prints — crafted in-house on our MAXJET Flatbed UV Printer with delivery across Bengaluru &amp; Karnataka.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-whatsapp" href="https://wa.me/919164254411?text=Namaste%20Auraa%20Studio!%20I%20would%20like%20to%20order%20a%20custom%20UV%20print." target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.07c-.24.68-1.42 1.31-1.95 1.39-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.15-.2-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
+              <span data-i18n="ctaOrder">Order on WhatsApp</span>
+            </a>
+            <a class="btn btn-outline" href="#calculator" data-i18n="ctaCalc">Calculate Instant Price</a>
+          </div>
+
+          <div class="trust-row">
+            <span>Waterproof &amp; Scratch Resistant</span>
+            <span>Free Preview Before Print</span>
+            <span>Same-Street Custom Framing</span>
+            <span>All-Karnataka Delivery</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img src="assets/hero-livingroom.jpg" alt="Luxury Bengaluru living room featuring Auraa Studio devotional UV canvas, glossy acrylic lotus print, and geometric gold triptych" width="1280" height="720" fetchpriority="high">
+          </div>
+          <div class="floating-badge top-left">
+            <strong>₹599</strong>
+            <small>8×12" Glossy Acrylic</small>
+          </div>
+          <div class="floating-badge bottom-right">
+            <strong>24–48 hrs</strong>
+            <small>Bengaluru Express Ready</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KPI Strip -->
+    <section class="stats-band" aria-label="Studio metrics">
+      <div class="container">
+        <div class="stats-grid reveal">
+          <div class="stat-card">
+            <div class="stat-num" data-target="30" data-suffix="+">30+</div>
+            <div class="stat-label">Ready Product Formats</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-target="450" data-prefix="₹" data-suffix="/ft²">₹450/ft²</div>
+            <div class="stat-label">Custom UV Canvas Rate</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-target="48" data-suffix=" hrs">48 hrs</div>
+            <div class="stat-label">Bengaluru Turnaround</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-target="8" data-suffix="+ Cities">8+ Cities</div>
+            <div class="stat-label">Across Karnataka Courier</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collections Gallery -->
+    <section id="collections">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow" data-i18n="collectionsEyebrow">Curated Studio Collections</div>
+          <h2 class="section-title" data-i18n="collectionsTitle">Crafted for <span class="gold-text">Pooja Rooms, Homes &amp; Brands</span></h2>
+          <p class="section-lead">Every piece is UV-cured in-house for rich devotional colours, razor-sharp detail, and years of fade-resistant brilliance. Tap any card to preview.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter collections">
+          <button class="filter-btn is-active" data-filter="all" type="button">All</button>
+          <button class="filter-btn" data-filter="devotional" type="button">Devotional Art</button>
+          <button class="filter-btn" data-filter="tiles" type="button">Photo Tiles</button>
+          <button class="filter-btn" data-filter="custom" type="button">Custom Photo</button>
+          <button class="filter-btn" data-filter="nameplate" type="button">Name Plates</button>
+          <button class="filter-btn" data-filter="specialty" type="button">Tiles &amp; Carpet</button>
+        </div>
+
+        <div class="products-grid">
+          <article class="product-card reveal" data-category="devotional">
+            <div class="product-media">
+              <span class="product-badge">Best Seller</span>
+              <img src="assets/auraa-launch-poster.jpg" alt="Auraa Studio launch showcase with Jagannath UV canvas, Lakshmi acrylic, and 9-tile family photo grid" loading="lazy">
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Devotional • UV Canvas &amp; Acrylic</div>
+              <h3 class="product-title">Jagannath, Lakshmi &amp; Balaji Collection</h3>
+              <p class="product-desc">Museum-grade devotional prints including Jagannath, Kedarnath, Venkateswara, Lakshmi, Shiva, Murugan, Buddha, Nandi &amp; Raja Ravi Varma art.</p>
+              <div class="product-foot">
+                <div class="price-tag"><strong>₹599 – ₹5,499</strong><small>Acrylic &amp; Framed Canvas</small></div>
+                <button class="mini-btn" type="button" data-preview-btn>Preview</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="tiles custom">
+            <div class="product-media">
+              <span class="product-badge">Renter Favorite</span>
+              <img src="assets/gallery-wall.jpg" alt="Backlit golden halo devotional frame beside a 3x3 grid of frameless glossy photo tiles" loading="lazy">
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Mixtiles-Style • No Nail, No Damage</div>
+              <h3 class="product-title">Stickable Photo Tiles (Bundle Packs)</h3>
+              <p class="product-desc">8×8" lightweight peel-and-stick tiles for Bengaluru rented flats, PGs &amp; family walls. Zero drilling — stick, remove, and restick anytime.</p>
+              <div class="product-foot">
+                <div class="price-tag"><strong>₹1,499 – ₹4,499</strong><small>Sets of 4, 6, 9 &amp; 16</small></div>
+                <button class="mini-btn" type="button" data-preview-btn>Preview</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="devotional custom">
+            <div class="product-media">
+              <span class="product-badge">Studio Signature</span>
+              <img src="assets/hero-livingroom.jpg" alt="Luxury living room triptych and lotus glossy acrylic wall display" loading="lazy">
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Living Room • Modern Decor</div>
+              <h3 class="product-title">3-Panel Geometric Triptych &amp; Lotus Art</h3>
+              <p class="product-desc">Contemporary gold-and-ivory triptych canvas sets, Mughal heritage art, Hampi murals &amp; custom family/wedding portraits with free preview.</p>
+              <div class="product-foot">
+                <div class="price-tag"><strong>₹450 – ₹650/ft²</strong><small>Custom sizes available</small></div>
+                <button class="mini-btn" type="button" data-preview-btn>Preview</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="specialty">
+            <div class="product-media">
+              <span class="product-badge">In-House MAXJET</span>
+              <img src="assets/uv-process.jpg" alt="MAXJET UV flatbed printer curing gold and emerald ornamental art on rigid acrylic panel" loading="lazy">
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Rigid Flatbed UV Printing</div>
+              <h3 class="product-title">Ceramic Tiles, Glass, Wood &amp; Carpet Prints</h3>
+              <p class="product-desc">Direct UV printing on pooja/kitchen ceramic tiles, decorative glass, MDF wood panels, ACP shop boards, and custom printed carpets.</p>
+              <div class="product-foot">
+                <div class="price-tag"><strong>Custom Quote</strong><small>Starts ₹450 / sq. ft.</small></div>
+                <button class="mini-btn" type="button" data-preview-btn>Preview</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="nameplate">
+            <div class="product-media">
+              <span class="product-badge">High Margin</span>
+              <img src="assets/gallery-wall.jpg" alt="Luxury backlit gold devotional frame and entrance home decor" loading="lazy">
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Home &amp; Office Identity</div>
+              <h3 class="product-title">Kannada &amp; English Door Name Plates</h3>
+              <p class="product-desc">Waterproof acrylic, wood &amp; backlit LED name plates with optional Ganesha/Lakshmi motif for flats, villas, clinics, and offices.</p>
+              <div class="product-foot">
+                <div class="price-tag"><strong>₹999 onwards</strong><small>Studs or LED Halo</small></div>
+                <button class="mini-btn" type="button" data-preview-btn>Preview</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="custom devotional">
+            <div class="product-media">
+              <span class="product-badge">AI Enhanced</span>
+              <img src="assets/auraa-launch-poster.jpg" alt="Custom family photo grid and tribute portraits" loading="lazy">
+            </div>
+            <div class="product-body">
+              <div class="product-cat">AI Photo Restoration &amp; Tributes</div>
+              <h3 class="product-title">Custom Wedding, Baby &amp; Memorial Prints</h3>
+              <p class="product-desc">Blurry or old photo? We enhance, restore, and build custom gold-temple or studio mockups. Free restoration on orders ₹1,999+.</p>
+              <div class="product-foot">
+                <div class="price-tag"><strong>₹199 / Free*</strong><small>*Free above ₹1,999 order</small></div>
+                <button class="mini-btn" type="button" data-preview-btn>Preview</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Live Price Calculator -->
+    <section id="calculator" class="calc-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow" data-i18n="calcEyebrow">Live Price Estimator</div>
+          <h2 class="section-title" data-i18n="calcTitle">Instant <span class="gold-text">Size &amp; Price</span> Calculator</h2>
+          <p class="section-lead">Pick a preset size or enter custom dimensions in inches to calculate square footage, live offer pricing, 50% advance, and launch your WhatsApp order in one tap.</p>
+        </div>
+
+        <div class="calc-grid reveal">
+          <div class="calc-panel">
+            <div class="field-group">
+              <label class="field-label" for="calc-product">1. Select Product</label>
+              <select id="calc-product" class="control">
+                <option value="acrylic">UV Acrylic Print (3mm–5mm Glossy)</option>
+                <option value="canvas">Ultra View UV Canvas (Ready-to-Hang Framed)</option>
+                <option value="tiles">Stickable Photo Tiles (8×8" Bundle)</option>
+                <option value="nameplate">Door Name Plate (Kannada / English)</option>
+                <option value="custom">Tile / Glass / Wood / Carpet Print (per sq.ft.)</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">2. Pick Preset Size (or enter custom below)</span>
+              <div id="size-chips" class="chip-grid"></div>
+              <div class="custom-dims">
+                <div>
+                  <label for="calc-w">Custom Width (inches)</label>
+                  <input id="calc-w" type="number" min="4" max="120" value="12">
+                </div>
+                <div>
+                  <label for="calc-h">Custom Height (inches)</label>
+                  <input id="calc-h" type="number" min="4" max="120" value="18">
+                </div>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">3. Premium Upgrades</span>
+              <div class="addon-list">
+                <label class="addon-item">
+                  <span class="addon-left">
+                    <input class="addon-check" type="checkbox" data-price="350" data-name="Floating Brass Studs">
+                    <span>Floating Brass Studs Mount</span>
+                  </span>
+                  <span class="addon-price">+₹350</span>
+                </label>
+                <label class="addon-item">
+                  <span class="addon-left">
+                    <input class="addon-check" type="checkbox" data-price="899" data-name="LED Backlit Halo Frame">
+                    <span>LED Backlit Halo Frame</span>
+                  </span>
+                  <span class="addon-price">+₹899</span>
+                </label>
+                <label class="addon-item">
+                  <span class="addon-left">
+                    <input class="addon-check" type="checkbox" data-price="499" data-name="Siddeshwara Gold Frame">
+                    <span>Siddeshwara Custom Gold Frame</span>
+                  </span>
+                  <span class="addon-price">+₹499</span>
+                </label>
+                <label class="addon-item">
+                  <span class="addon-left">
+                    <input class="addon-check" type="checkbox" data-price="199" data-name="AI Photo Restoration">
+                    <span>AI Photo Restoration (FREE on ₹1,999+)</span>
+                  </span>
+                  <span class="addon-price">+₹199</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field-group" style="margin-bottom:0;">
+              <label class="field-label" for="calc-city">4. Delivery Location</label>
+              <select id="calc-city" class="control">
+                <option>Bengaluru (24–48 hrs)</option>
+                <option>Mysuru (3–4 days)</option>
+                <option>Mangaluru / Udupi (3–5 days)</option>
+                <option>Hubballi / Dharwad (3–5 days)</option>
+                <option>Belagavi (4–5 days)</option>
+                <option>Davanagere / Shivamogga (3–5 days)</option>
+                <option>Other Karnataka City (3–5 days)</option>
+              </select>
+            </div>
+          </div>
+
+          <aside class="calc-summary" aria-live="polite">
+            <div class="preview-stage">
+              <div id="preview-mockup" class="preview-mockup">12 × 18"</div>
+            </div>
+
+            <div class="summary-rows">
+              <div class="summary-row"><span>Product</span><strong id="out-product">—</strong></div>
+              <div class="summary-row"><span>Dimensions</span><strong id="out-size">—</strong></div>
+              <div class="summary-row"><span>Print Area</span><strong id="out-area">—</strong></div>
+              <div class="summary-row"><span>Delivery</span><strong id="out-delivery">—</strong></div>
+            </div>
+
+            <div class="total-box">
+              <div>
+                <div style="font-size:0.78rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--ivory-dim);">Launch Offer Price</div>
+                <div id="out-mrp" class="total-mrp">₹1,599</div>
+              </div>
+              <div id="out-offer" class="total-offer">₹999</div>
+            </div>
+
+            <p id="out-advance" class="advance-note">50% Advance to start: ₹500 • Free preview before printing</p>
+
+            <a id="calc-wa-btn" class="btn btn-whatsapp" href="https://wa.me/919164254411" target="_blank" rel="noopener">
+              Order This Estimate on WhatsApp →
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- In-House MAXJET UV Tech & Gloss Comparison -->
+    <section id="uv-tech">
+      <div class="container">
+        <div class="tech-grid reveal">
+          <div class="tech-photo-wrap">
+            <img src="assets/uv-process.jpg" alt="MAXJET Flatbed UV printer curing rich metallic ink with violet UV LED light" loading="lazy">
+            <div class="uv-beam" aria-hidden="true"></div>
+          </div>
+
+          <div>
+            <div class="eyebrow">In-House Manufacturing Power</div>
+            <h2 class="section-title">MAXJET Flatbed <span class="gold-text">UV LED Printing</span></h2>
+            <p class="section-lead">Unlike ordinary ink printers that soak into paper, our UV LED light cures CMYK + white ink instantly onto rigid surfaces — making every print vibrant, waterproof, and built to last decades.</p>
+
+            <div class="benefit-grid">
+              <div class="benefit-card">
+                <h3>⚡ Instant UV Curing</h3>
+                <p>No drying delays — fast 24–48 hr Bengaluru dispatch.</p>
+              </div>
+              <div class="benefit-card">
+                <h3>💧 Waterproof &amp; Scratch-Proof</h3>
+                <p>Ideal for pooja rooms, kitchen backsplash tiles &amp; bathrooms.</p>
+              </div>
+              <div class="benefit-card">
+                <h3>✨ White Ink &amp; Gloss</h3>
+                <p>Brilliant colours even on clear acrylic, dark wood &amp; black boards.</p>
+              </div>
+              <div class="benefit-card">
+                <h3>🎨 Multi-Surface Ready</h3>
+                <p>Canvas, acrylic, ceramic tile, glass, MDF wood, ACP &amp; carpets.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-head reveal" style="margin-top:4.5rem;margin-bottom:1rem;">
+          <div class="eyebrow">Interactive Finish Comparison</div>
+          <h3 class="section-title" style="font-size:clamp(1.6rem,3vw,2.4rem);">Slide to Compare <span class="gold-text">UV Gloss Acrylic</span> vs. Textured Canvas</h3>
+        </div>
+
+        <div class="compare-box reveal" aria-label="Compare UV Gloss Acrylic and Textured Canvas finish">
+          <div class="compare-layer compare-matte">
+            <img src="assets/hero-livingroom.jpg" alt="Textured museum canvas finish" loading="lazy">
+          </div>
+          <div class="compare-layer compare-gloss">
+            <img src="assets/hero-livingroom.jpg" alt="High-gloss UV acrylic finish" loading="lazy">
+          </div>
+          <span class="compare-label left">UV Gloss Acrylic</span>
+          <span class="compare-label right">Textured UV Canvas</span>
+          <div class="compare-handle" aria-hidden="true"><div class="compare-knob">↔</div></div>
+          <input id="compare-range" class="compare-range" type="range" min="10" max="90" value="50" aria-label="Drag to compare acrylic gloss and matte canvas">
+        </div>
+      </div>
+    </section>
+
+    <!-- Corporate Awards & B2B -->
+    <section id="corporate" class="calc-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Bulk, IT Parks &amp; Wholesale</div>
+          <h2 class="section-title">Corporate Awards &amp; <span class="gold-text">B2B Rate Card</span></h2>
+          <p class="section-lead">Special wholesale rates for Bengaluru IT companies, schools, hospitals, gift shops, photo studios, interior designers, and temple trusts across Karnataka.</p>
+        </div>
+
+        <div class="table-wrap reveal">
+          <table>
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>1–9 pcs</th>
+                <th>10–49 pcs</th>
+                <th>50+ pcs (Best Rate)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Acrylic Trophy (Small)</td><td>₹799</td><td>₹649</td><td class="best-col">₹499</td></tr>
+              <tr><td>Acrylic Trophy (Premium)</td><td>₹1,499</td><td>₹1,199</td><td class="best-col">₹999</td></tr>
+              <tr><td>Wooden Plaque / Memento</td><td>₹999</td><td>₹799</td><td class="best-col">₹649</td></tr>
+              <tr><td>Desk Name Plate</td><td>₹699</td><td>₹549</td><td class="best-col">₹449</td></tr>
+              <tr><td>Shop QR Stand (Acrylic)</td><td>₹499</td><td>₹399</td><td class="best-col">₹299</td></tr>
+              <tr><td>Employee Photo Frame</td><td>₹599</td><td>₹479</td><td class="best-col">₹399</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div style="text-align:center;margin-top:1.9rem;" class="reveal">
+          <a class="btn btn-gold" href="https://wa.me/919164254411?text=Namaste%20Auraa%20Studio!%20I%20need%20wholesale%20%2F%20corporate%20bulk%20pricing." target="_blank" rel="noopener">
+            Request Wholesale / Partner Catalog (20–30% Margin)
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Framing Partner + Karnataka Coverage -->
+    <section id="partner">
+      <div class="container dual-grid reveal">
+        <article class="feature-card">
+          <div class="eyebrow">Same-Street Advantage</div>
+          <h3>Siddeshwara Arts &amp; Frames</h3>
+          <p style="color:var(--ivory-muted);">Located just steps away at <strong>No. 344, 10th A Main Road, Jayanagar 3rd Block</strong>, our official framing partner completes your turnkey wall art with handcrafted framing and heritage artwork.</p>
+          <ul class="footer-list" style="margin-top:1rem;list-style:none;">
+            <li>✦ Authentic Tanjore Paintings</li>
+            <li>✦ Customized Wood &amp; Gold Moulding Frames</li>
+            <li>✦ Original Paintings, Reproductions &amp; Limited Editions</li>
+            <li>✦ Decorative Mirrors • Direct: <strong>+91 98803 99313</strong></li>
+          </ul>
+        </article>
+
+        <article class="feature-card">
+          <div class="eyebrow">Karnataka-Wide Network</div>
+          <h3>Safe Packed. Fast Delivered.</h3>
+          <p style="color:var(--ivory-muted);">Every parcel ships with corner guards, bubble wrap, thermocol cushioning, and fragile protection. Packing video shared on WhatsApp before dispatch.</p>
+          <div class="city-chips">
+            <span class="city-chip primary">Bengaluru (24–48 hrs)</span>
+            <span class="city-chip">Mysuru</span>
+            <span class="city-chip">Mangaluru</span>
+            <span class="city-chip">Udupi</span>
+            <span class="city-chip">Hubballi–Dharwad</span>
+            <span class="city-chip">Belagavi</span>
+            <span class="city-chip">Davanagere</span>
+            <span class="city-chip">Shivamogga</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Quick Answers</div>
+          <h2 class="section-title">Frequently Asked <span class="gold-text">Questions</span></h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary>How do I place an order?</summary>
+            <p>Use the Price Calculator above or tap WhatsApp (+91 91642 54411). Share your photo/design and preferred size. We send a free preview mockup before printing — nothing prints without your approval.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What is the advance payment &amp; delivery rule?</summary>
+            <p>We take a 50% advance via UPI/bank transfer to start production, and the remaining 50% before dispatch or on delivery. We send a finished product photo and packing video before shipping.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Are your UV prints safe for pooja rooms and kitchens?</summary>
+            <p>Yes! UV-cured ink on acrylic, ceramic tiles, and framed canvas is waterproof, scratch-resistant, and fade-resistant — ideal for lamps, humidity, and everyday cleaning.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How fast is delivery in Bengaluru and Karnataka?</summary>
+            <p>Bengaluru orders are ready in 24–48 hours (pickup at Jayanagar 3rd Block or express delivery). Mysuru, Mangaluru, Udupi, Hubballi, Belagavi, Davanagere, and Shivamogga arrive in 3–5 days via safe courier.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do you work with photographers, interior designers, and gift shops?</summary>
+            <p>Yes — our Karnataka Partner Program offers 20–30% wholesale margins with zero inventory risk. Send us your client's photo/order; we print, frame, and ship directly.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-name" style="font-size:1.55rem;margin-bottom:0.5rem;">AURAA STUDIO</div>
+          <p style="color:var(--ivory-muted);max-width:360px;font-size:0.9rem;">
+            Premium Prints. Lasting Colours. Made For Your Space.<br>
+            Owned &amp; managed by <strong>Supreeth A</strong> (ಔರಾ ಸ್ಟುಡಿಯೋ).
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-title">Visit &amp; Contact</div>
+          <div class="footer-list">
+            <span>No. 315, 10th A Main Road, Jayanagar 3rd Block, Bengaluru – 560011</span>
+            <a href="tel:+919164254411">Phone / WhatsApp: +91 91642 54411</a>
+            <a href="https://www.instagram.com/auraa_studio_bengaluru/" target="_blank" rel="noopener">Instagram: @auraa_studio_bengaluru</a>
+            <span>Email: aurrastudio11@gmail.com</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-title">Quick Links</div>
+          <div class="footer-list">
+            <a href="#collections">Collections</a>
+            <a href="#calculator">Price Calculator</a>
+            <a href="#uv-tech">MAXJET UV Printer</a>
+            <a href="#corporate">Corporate Awards &amp; B2B</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 AURAA STUDIO, Jayanagar, Bengaluru. All rights reserved.</span>
+        <span>Framing Partner: Siddeshwara Arts &amp; Frames (No. 344, 10th A Main Rd)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky WhatsApp FAB -->
+  <a class="fab-whatsapp" href="https://wa.me/919164254411?text=Namaste%20Auraa%20Studio!%20I%20saw%20your%20website%20and%20want%20to%20order." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.07c-.24.68-1.42 1.31-1.95 1.39-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.15-.2-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
+    <span>WhatsApp Order</span>
+  </a>
+
+  <!-- Product Lightbox Modal -->
+  <dialog id="product-lightbox" class="lightbox" aria-labelledby="lb-title">
+    <button class="lightbox-close" type="button" aria-label="Close preview">×</button>
+    <img id="lb-img" class="lightbox-img" src="" alt="">
+    <div class="lightbox-body">
+      <h3 id="lb-title" class="product-title" style="font-size:1.5rem;"></h3>
+      <p id="lb-desc" style="color:var(--ivory-muted);margin:0.4rem 0 1rem;"></p>
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+        <strong id="lb-price" style="font-size:1.3rem;color:var(--gold-300);"></strong>
+        <a id="lb-wa" class="btn btn-whatsapp" href="#" target="_blank" rel="noopener">Order on WhatsApp →</a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
