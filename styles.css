@@ -1505,6 +1505,9 @@ dialog.lightbox::backdrop {
   height: 100%;
   display: block;
   border-radius: 50%;
+  background: #ffffff;
+  object-fit: cover;
+  padding: 2px;
 }
 
 .services-grid {

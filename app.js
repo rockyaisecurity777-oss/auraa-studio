@@ -676,13 +676,13 @@
     },
     custom: {
       label: 'Tile / Glass / Wood / Carpet Print',
-      rateSqFt: 450,
+      rateSqFt: 800,
       mrpMult: 1.44,
       presets: [
-        { label: '12 × 12"', w: 12, h: 12, price: 450, mrp: 650 },
-        { label: '24 × 18"', w: 24, h: 18, price: 1350, mrp: 1950 },
-        { label: '36 × 24"', w: 36, h: 24, price: 2700, mrp: 3900 },
-        { label: '48 × 36"', w: 48, h: 36, price: 5400, mrp: 7800 },
+        { label: '12 × 12"', w: 12, h: 12, price: 800, mrp: 1150 },
+        { label: '24 × 18"', w: 24, h: 18, price: 2400, mrp: 3450 },
+        { label: '36 × 24"', w: 36, h: 24, price: 4800, mrp: 6900 },
+        { label: '48 × 36"', w: 48, h: 36, price: 9600, mrp: 13800 },
       ],
     },
   };

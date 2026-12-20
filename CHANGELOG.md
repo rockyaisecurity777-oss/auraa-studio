@@ -13,6 +13,11 @@ All changes follow **Semantic Versioning** (`MAJOR.MINOR.PATCH`), matching our e
 
 ---
 
+## [v3.3.1] — 2026-12-20
+### Changed
+- Replaced site header, footer & favicon logo with the **official uploaded AURAA STUDIO logo** (`assets/auraa-official-logo.jpg`, also archived in Google Drive `07_Logo_And_Branding/`)
+- Updated pricing rate from **₹450/sq.ft.** to **₹800/sq.ft.** across KPI strip, collection cards, and Live Size & Price Calculator presets (`12×12"` → `₹800`, `24×18"` → `₹2,400`, `36×24"` → `₹4,800`, `48×36"` → `₹9,600`)
+
 ## [v3.3.0] — 2026-12-19
 ### Added
 - **Interactive Gallery Print / Size / Finish / Bulk-Qty Customizer** inside the Lightbox (`1` to `5000+` pcs with automatic `10+` / `50+` / `200+` wholesale discount badges → WhatsApp order)
