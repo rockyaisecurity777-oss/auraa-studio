@@ -13,6 +13,10 @@ All changes follow **Semantic Versioning** (`MAJOR.MINOR.PATCH`), matching our e
 
 ---
 
+## [v3.4.1] — 2026-12-20
+### Fixed
+- Matched official **AURAA STUDIO** logo background seamlessly to the site's dark emerald theme (`#071f18`) in both header & footer using lossless hue-preserving invert + `mix-blend-mode: screen` (no white box)
+
 ## [v3.4.0] — 2026-12-20
 ### Added
 - **One-Click `auraastudio.in` Cloudflare Launch Ready:** Added full canonical, Open Graph, Twitter Card & JSON-LD `url`/`logo` metadata for `https://auraastudio.in/`
