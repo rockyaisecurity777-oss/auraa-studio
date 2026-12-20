@@ -13,6 +13,12 @@ All changes follow **Semantic Versioning** (`MAJOR.MINOR.PATCH`), matching our e
 
 ---
 
+## [v3.4.0] — 2026-12-20
+### Added
+- **One-Click `auraastudio.in` Cloudflare Launch Ready:** Added full canonical, Open Graph, Twitter Card & JSON-LD `url`/`logo` metadata for `https://auraastudio.in/`
+- Updated `sitemap.xml` with `#gallery`, `#vastu`, `#services`, `#calculator`, `#visit-us`
+- Added executable `deploy-auraastudio.sh` (checks DNS + deploys via Wrangler Pages) and `ops/ONE_CLICK_GO_LIVE_TOMORROW.md`
+
 ## [v3.3.1] — 2026-12-20
 ### Changed
 - Replaced site header, footer & favicon logo with the **official uploaded AURAA STUDIO logo** (`assets/auraa-official-logo.jpg`, also archived in Google Drive `07_Logo_And_Branding/`)
