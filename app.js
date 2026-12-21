@@ -112,7 +112,7 @@
         }
       });
     },
-    { threshold: 0.12 }
+    { threshold: 0.01 }
   );
   document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
 

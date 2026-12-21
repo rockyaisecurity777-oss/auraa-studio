@@ -2,8 +2,8 @@
 
 **Prepared by:** James AI Solutions (https://jamesaisolutions.com)  
 **Client:** AURAA STUDIO (ಔರಾ ಸ್ಟುಡಿಯೋ)  
-**Date:** 20 December 2026  
-**Latest Release:** `v3.4.1` (GitHub `main`)
+**Date:** 21 December 2026  
+**Latest Release:** `v3.4.2` (GitHub `main` · Live on Cloudflare Pages)
 
 ---
 
@@ -17,14 +17,18 @@
 - **Same-Street Framing Partner:** Siddeshwara Arts & Frames — No. 344, 10th A Main Road, Jayanagar 3rd Block, Bengaluru – 560011 (`+91 98803 99313`)
 - **Instagram Handle:** `@auraa_studio_bengaluru` (https://www.instagram.com/auraa_studio_bengaluru/)
 - **In-House Printer:** MAXJET Flatbed UV Printer (CMYK + UV LED curing)
-- **Domain:** `auraastudio.in` *(purchased on Hostinger — awaiting email verification & Cloudflare nameserver update)*
+- **Domain:** `auraastudio.in` *(registered at Hostinger; DNS & SSL active on Cloudflare: `clay.ns.cloudflare.com`, `gigi.ns.cloudflare.com`)*
 
 ---
 
 ## 2. Live URLs & Codebase Locations
-- **Active Preview Website (HTTP/2 200, HTTPS):** https://rockyaisecurity777-oss.github.io/auraa-studio/
-- **Target Production Domain:** https://auraastudio.in/
-- **GitHub Repository:** https://github.com/rockyaisecurity777-oss/auraa-studio (`main` · latest tag `v3.4.1`)
+- **Live Production Website (HTTP/2 200, HTTPS, Cloudflare Edge):** https://auraastudio.in/ & https://www.auraastudio.in/
+- **Cloudflare Pages Deployment URL:** https://auraa-studio.pages.dev/ *(latest: `b729fa19.auraa-studio.pages.dev`)*
+- **GitHub Pages Backup Preview:** https://rockyaisecurity777-oss.github.io/auraa-studio/
+- **GitHub Repository:** https://github.com/rockyaisecurity777-oss/auraa-studio (`main` · latest tag `v3.4.2`)
+- **Cloudflare Zone / Account:** Zone `adddacb6ab9d391be1d40e582a9cee75` · Account `da361e87ce49f2cd070be9ddcef73cfe` · Project `auraa-studio`
+- **Release Backups (ZIP Archives):** `/Users/rr/Library/CloudStorage/GoogleDrive-rockyaisecurity777@gmail.com/My Drive/AURAA_STUDIO_MASTER_COLLECTIONS/09_Release_Backups/`
+- **Release & Rollback Ledger:** `ops/RELEASE_AND_BACKUP_LOG.md`
 - **Local Git Repo:** `/Users/rr/Library/CloudStorage/GoogleDrive-rockyaisecurity777@gmail.com/My Drive/auraa-studio-website`
 - **Google Drive Master Collections (72+ organized files across 8 folders):**
   `/Users/rr/Library/CloudStorage/GoogleDrive-rockyaisecurity777@gmail.com/My Drive/AURAA_STUDIO_MASTER_COLLECTIONS/`
@@ -69,14 +73,11 @@
 
 ---
 
-## 5. Pending 3-Step Go-Live Checklist (`auraastudio.in` on Cloudflare)
-1. **Verify domain email in Hostinger** and create/open a new **Cloudflare account** → **Add a site** → `auraastudio.in` (**Free**) → copy the **2 Cloudflare nameservers**.
-2. **In Hostinger hPanel → Domains → `auraastudio.in` → DNS / Nameservers**, replace Hostinger defaults with those **2 Cloudflare nameservers** and **Save**.
-3. **In Cloudflare → Workers & Pages → Create → Pages → Connect to Git:**
-   - Repo: `rockyaisecurity777-oss/auraa-studio`
-   - Branch: `main` | Framework: `None` | Build command: *(blank)* | Output directory: `/`
-   - Add custom domains: `auraastudio.in` and `www.auraastudio.in`
-   - SSL/TLS: **Full (strict)** + **Always Use HTTPS**
+## 5. Production Status & Next Release (`v3.5.0` Planned)
+- **Live & Verified (`v3.4.2`, 21 Dec 2026):** `https://auraastudio.in`, `https://www.auraastudio.in`, `sitemap.xml`, `robots.txt` all return `HTTP/2 200` on Cloudflare (`Full (strict)` + `Always Use HTTPS`).
+- **Pending for `v3.5.0`:** Download `AURAA-Siddheshwara-Cloudflare.zip` / `siddheshwara-emblem.png` from ChatGPT Library, merge cleanly (preserving the `v3.4.2` gallery fix), tag `v3.5.0`, back up, and deploy to Cloudflare Pages.
+- **Optional:** Connect GitHub (`rockyaisecurity777-oss/auraa-studio`) to Cloudflare Pages for automatic deploys on every push to `main`.
+- **SEO Post-Launch:** Submit `https://auraastudio.in/sitemap.xml` in Google Search Console and update the link in Instagram, WhatsApp Business, and Google Business Profile.
 
 ---
 

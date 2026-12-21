@@ -13,6 +13,16 @@ All changes follow **Semantic Versioning** (`MAJOR.MINOR.PATCH`), matching our e
 
 ---
 
+## [v3.4.2] — 2026-12-21
+### Fixed
+- Fixed critical live gallery visibility bug where `.gallery-masonry` (64 artworks, ~40,960px tall) stayed stuck at `opacity: 0` because `revealObserver` required `threshold: 0.12` (~4,915px visible simultaneously). Removed `reveal` from `.gallery-masonry` in `index.html` and lowered `revealObserver` threshold from `0.12` to `0.01` in `app.js`.
+
+### Deployed & Infrastructure
+- **Production domain LIVE on Cloudflare Pages:** `https://auraastudio.in` and `https://www.auraastudio.in` (`HTTP/2 200`, `server: cloudflare`, SSL/TLS `Full (strict)` + `Always Use HTTPS`).
+- Nameservers active: `clay.ns.cloudflare.com`, `gigi.ns.cloudflare.com` (domain registrar remains Hostinger).
+- Cloudflare Pages deployments: `a6370c6f` (`2026-12-20`, initial `v3.4.1` launch) → `b729fa19` (`2026-12-21`, `v3.4.2` gallery fix + edge cache purge).
+- Added enterprise release & backup ledger (`ops/RELEASE_AND_BACKUP_LOG.md`) and versioned ZIP backup (`auraa-studio-v3.4.2-2026-12-21.zip` in `AURAA_STUDIO_MASTER_COLLECTIONS/09_Release_Backups/`).
+
 ## [v3.4.1] — 2026-12-20
 ### Fixed
 - Matched official **AURAA STUDIO** logo background seamlessly to the site's dark emerald theme (`#071f18`) in both header & footer using lossless hue-preserving invert + `mix-blend-mode: screen` (no white box)
