@@ -13,6 +13,15 @@ All changes follow **Semantic Versioning** (`MAJOR.MINOR.PATCH`), matching our e
 
 ---
 
+## [v3.5.0] — 2026-12-21
+### Added
+- **Sacred Siddheshwara Arts & Frames Emblem (`assets/siddheshwara-emblem.jpg`):** Vibrant gold/emerald/ruby brass deepa & lotus emblem on solid black (seamlessly blended with `mix-blend-mode: screen`), zero text/numbers/dates. Also archived in `AURAA_STUDIO_MASTER_COLLECTIONS/07_Logo_And_Branding/`.
+- **Two-Sided Glowing Jyothi Flames & Falling Emblems on Hero:** Added left and right `.jyothi-rail` bands with flickering glowing Jyothi flames above emblem pedestals and gently falling rotating emblems (`@keyframes jyothiFlicker`, `@keyframes emblemFall`). Mobile-safe and respects `prefers-reduced-motion`.
+- **Emblem Placed in All 3 Key Partner Locations:**
+  1. **Framing Partner (`#partner`)** — prominent `76×76` emblem beside `Siddeshwara Arts & Frames`.
+  2. **Address / Visit Us (`#visit-us`)** — inline `28×28` emblem before `Framing Partner: Siddeshwara Arts & Frames (No. 344, same street)`.
+  3. **Footer (`.footer-bottom`)** — inline `24×24` emblem before `Framing Partner: Siddeshwara Arts & Frames (No. 344, 10th A Main Rd)`.
+
 ## [v3.4.2] — 2026-12-21
 ### Fixed
 - Fixed critical live gallery visibility bug where `.gallery-masonry` (64 artworks, ~40,960px tall) stayed stuck at `opacity: 0` because `revealObserver` required `threshold: 0.12` (~4,915px visible simultaneously). Removed `reveal` from `.gallery-masonry` in `index.html` and lowered `revealObserver` threshold from `0.12` to `0.01` in `app.js`.

@@ -14,7 +14,8 @@
 
 | Version | Date (IST) | Git Tag / Commit | Cloudflare Deployment | Backup Archive | Status | Summary |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`v3.4.2`** | `2026-12-21` | `v3.4.2` (`main`) | `b729fa19.auraa-studio.pages.dev` | `auraa-studio-v3.4.2-2026-12-21.zip` | **LIVE** | Fixed `.gallery-masonry` stuck at `opacity: 0` (`threshold: 0.01`, removed `reveal`); edge cache purged; domain live over HTTPS. |
+| **`v3.5.0`** | `2026-12-21` | `v3.5.0` (`main`) | Pending deploy | `auraa-studio-v3.5.0-2026-12-21.zip` | **RELEASING** | Added sacred Siddheshwara emblem (zero text), two-sided hero glowing Jyothi flames + falling emblems, and emblem in `#partner`, `#visit-us`, and footer. |
+| `v3.4.2` | `2026-12-21` | `v3.4.2` (`135f35b`) | `b729fa19.auraa-studio.pages.dev` | `auraa-studio-v3.4.2-2026-12-21.zip` | Superseded | Fixed `.gallery-masonry` stuck at `opacity: 0` (`threshold: 0.01`, removed `reveal`); edge cache purged; domain live over HTTPS. |
 | `v3.4.1` | `2026-12-20` | `v3.4.1` (`2b7c183`) | `a6370c6f.auraa-studio.pages.dev` | Git tag `v3.4.1` | Superseded | Initial Cloudflare Pages production deploy; logo matched to dark emerald theme. |
 | `v3.4.0` | `2026-12-20` | `v3.4.0` (`8876257`) | — | Git tag `v3.4.0` | Archived | Cloudflare launch config (`_headers`, `_redirects`, `wrangler.jsonc`), canonical SEO, `sitemap.xml`, `deploy-auraastudio.sh`. |
 | `v3.3.1` | `2026-12-20` | `v3.3.1` (`d0cf1a3`) | — | Git tag `v3.3.1` | Archived | Official AURAA STUDIO logo + rate updated to ₹800/sq.ft. |
@@ -53,5 +54,5 @@
 
 ---
 
-## 4. Planned Next Release (`v3.5.0`)
-- Integrate ChatGPT's Siddheshwara emblem (`siddheshwara-emblem.png` / `AURAA-Siddheshwara-Cloudflare.zip`) — falling logos with glowing Jyothi flames, emblem before framing partner details, address, and footer — **preserving the `v3.4.2` gallery fix**.
+## 4. Planned Next Release (`v3.5.1` / Optional)
+- Swap `assets/siddheshwara-emblem.jpg` if the user later wants to compare with ChatGPT's saved `siddheshwara-emblem.png`.

@@ -2113,3 +2113,189 @@ dialog.lightbox::backdrop {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ==========================================================================
+   v3.5.0 — SIDDHESHWARA SACRED EMBLEM & TWO-SIDED GLOWING JYOTHI RAILS
+   ========================================================================== */
+
+.siddheshwara-emblem {
+  display: block;
+  object-fit: contain;
+  mix-blend-mode: screen;
+  filter: drop-shadow(0 0 12px rgba(255, 196, 70, 0.42));
+  border-radius: 50%;
+}
+
+.partner-header {
+  display: flex;
+  align-items: center;
+  gap: 0.95rem;
+  margin-bottom: 0.85rem;
+}
+
+.partner-emblem {
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 16px rgba(255, 192, 68, 0.55));
+}
+
+.partner-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.partner-emblem-sm {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+.partner-emblem-xs {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+/* Two-sided hero Jyothi glow + falling emblems */
+.jyothi-rail {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 112px;
+  pointer-events: none;
+  z-index: 2;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.jyothi-left {
+  left: 10px;
+}
+
+.jyothi-right {
+  right: 10px;
+}
+
+.jyothi-lamp-glow {
+  position: relative;
+  margin-top: 22px;
+  width: 68px;
+  height: 92px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  z-index: 3;
+}
+
+.jyothi-flame {
+  width: 22px;
+  height: 34px;
+  margin-bottom: -10px;
+  border-radius: 50% 50% 50% 50% / 65% 65% 35% 35%;
+  background: radial-gradient(ellipse at 50% 70%, #fff9c4 0%, #ffb300 42%, #ff6d00 76%, transparent 100%);
+  box-shadow:
+    0 0 18px 8px rgba(255, 179, 0, 0.65),
+    0 0 42px 18px rgba(255, 111, 0, 0.35),
+    0 0 70px 28px rgba(212, 175, 55, 0.2);
+  transform-origin: center bottom;
+  animation: jyothiFlicker 1.9s ease-in-out infinite alternate;
+}
+
+.jyothi-pedestal {
+  width: 58px;
+  height: 58px;
+  filter: drop-shadow(0 0 18px rgba(255, 185, 56, 0.68));
+}
+
+.jyothi-drop {
+  position: absolute;
+  top: 78px;
+  width: 44px;
+  height: 44px;
+  opacity: 0;
+  will-change: transform, opacity;
+  filter: drop-shadow(0 0 14px rgba(255, 190, 60, 0.55));
+}
+
+.jyothi-drop.jd-1 {
+  width: 48px;
+  height: 48px;
+  animation: emblemFall 11s linear 0s infinite;
+}
+
+.jyothi-drop.jd-2 {
+  width: 36px;
+  height: 36px;
+  animation: emblemFall 13.5s linear 3.8s infinite;
+}
+
+.jyothi-drop.jd-3 {
+  width: 42px;
+  height: 42px;
+  animation: emblemFall 12s linear 7.4s infinite;
+}
+
+@keyframes jyothiFlicker {
+  0% {
+    transform: scale(0.94, 0.96) rotate(-1.5deg);
+    opacity: 0.92;
+  }
+  50% {
+    transform: scale(1.06, 1.09) rotate(1.2deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.98, 1.02) rotate(-0.8deg);
+    opacity: 0.95;
+  }
+}
+
+@keyframes emblemFall {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.88) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.92;
+  }
+  50% {
+    transform: translate3d(10px, 340px, 0) scale(1) rotate(180deg);
+    opacity: 0.88;
+  }
+  88% {
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate3d(-8px, 690px, 0) scale(0.82) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .jyothi-rail {
+    width: 60px;
+    opacity: 0.72;
+  }
+  .jyothi-lamp-glow {
+    width: 44px;
+    height: 66px;
+    margin-top: 14px;
+  }
+  .jyothi-flame {
+    width: 15px;
+    height: 24px;
+  }
+  .jyothi-pedestal {
+    width: 40px;
+    height: 40px;
+  }
+  .jyothi-drop {
+    width: 28px !important;
+    height: 28px !important;
+  }
+}
