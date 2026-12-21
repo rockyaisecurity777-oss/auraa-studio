@@ -3,7 +3,7 @@
 **Prepared by:** James AI Solutions (https://jamesaisolutions.com)  
 **Client:** AURAA STUDIO (ಔರಾ ಸ್ಟುಡಿಯೋ)  
 **Date:** 21 December 2026  
-**Latest Release:** `v3.5.0` (GitHub `main` · Live on Cloudflare Pages)
+**Latest Release:** `v3.5.1` (GitHub `main` · Live on Cloudflare Pages)
 
 ---
 
@@ -25,7 +25,7 @@
 - **Live Production Website (HTTP/2 200, HTTPS, Cloudflare Edge):** https://auraastudio.in/ & https://www.auraastudio.in/
 - **Cloudflare Pages Deployment URL:** https://auraa-studio.pages.dev/ *(latest: `b729fa19.auraa-studio.pages.dev`)*
 - **GitHub Pages Backup Preview:** https://rockyaisecurity777-oss.github.io/auraa-studio/
-- **GitHub Repository:** https://github.com/rockyaisecurity777-oss/auraa-studio (`main` · latest tag `v3.5.0`)
+- **GitHub Repository:** https://github.com/rockyaisecurity777-oss/auraa-studio (`main` · latest tag `v3.5.1`)
 - **Cloudflare Zone / Account:** Zone `adddacb6ab9d391be1d40e582a9cee75` · Account `da361e87ce49f2cd070be9ddcef73cfe` · Project `auraa-studio`
 - **Release Backups (ZIP Archives):** `/Users/rr/Library/CloudStorage/GoogleDrive-rockyaisecurity777@gmail.com/My Drive/AURAA_STUDIO_MASTER_COLLECTIONS/09_Release_Backups/`
 - **Release & Rollback Ledger:** `ops/RELEASE_AND_BACKUP_LOG.md`
@@ -73,8 +73,8 @@
 
 ---
 
-## 5. Production Status (`v3.5.0` Live)
-- **Live & Verified (`v3.5.0`, 21 Dec 2026):** `https://auraastudio.in` and `https://www.auraastudio.in` with two-sided glowing Jyothi flames + falling Siddheshwara emblems on the homepage hero, emblem in `#partner`, `#visit-us`, and footer, plus the `v3.4.2` gallery visibility fix preserved.
+## 5. Production Status (`v3.5.1` Live)
+- **Live & Verified (`v3.5.1`, 21 Dec 2026):** `https://auraastudio.in` and `https://www.auraastudio.in` featuring the **original transparent Siddheshwara emblem (`assets/siddheshwara-emblem.png`)** revolving 360° continuously in all 3 partner positions (`#partner`, `#visit-us`, footer) plus two-sided glowing Jyothi flames & falling emblems on the homepage hero, with the `v3.4.2` gallery visibility fix preserved.
 - **Optional:** Connect GitHub (`rockyaisecurity777-oss/auraa-studio`) to Cloudflare Pages for automatic deploys on every push to `main`.
 - **SEO Post-Launch:** Submit `https://auraastudio.in/sitemap.xml` in Google Search Console and update the link in Instagram, WhatsApp Business, and Google Business Profile.
 

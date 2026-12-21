@@ -14,7 +14,8 @@
 
 | Version | Date (IST) | Git Tag / Commit | Cloudflare Deployment | Backup Archive | Status | Summary |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`v3.5.0`** | `2026-12-21` | `v3.5.0` (`main`) | Pending deploy | `auraa-studio-v3.5.0-2026-12-21.zip` | **RELEASING** | Added sacred Siddheshwara emblem (zero text), two-sided hero glowing Jyothi flames + falling emblems, and emblem in `#partner`, `#visit-us`, and footer. |
+| **`v3.5.1`** | `2026-12-21` | `v3.5.1` (`main`) | Pending deploy | `auraa-studio-v3.5.1-2026-12-21.zip` | **RELEASING** | Replaced with original transparent `siddheshwara-emblem.png` (1254×1254 RGBA), continuous 360° spin in all 3 partner positions + hero pedestals & glowing Jyothi rails. |
+| `v3.5.0` | `2026-12-21` | `v3.5.0` (`9382741`) | `0f8b0240.auraa-studio.pages.dev` | `auraa-studio-v3.5.0-2026-12-21.zip` | Superseded | Added sacred Siddheshwara emblem (zero text), two-sided hero glowing Jyothi flames + falling emblems, and emblem in `#partner`, `#visit-us`, and footer. |
 | `v3.4.2` | `2026-12-21` | `v3.4.2` (`135f35b`) | `b729fa19.auraa-studio.pages.dev` | `auraa-studio-v3.4.2-2026-12-21.zip` | Superseded | Fixed `.gallery-masonry` stuck at `opacity: 0` (`threshold: 0.01`, removed `reveal`); edge cache purged; domain live over HTTPS. |
 | `v3.4.1` | `2026-12-20` | `v3.4.1` (`2b7c183`) | `a6370c6f.auraa-studio.pages.dev` | Git tag `v3.4.1` | Superseded | Initial Cloudflare Pages production deploy; logo matched to dark emerald theme. |
 | `v3.4.0` | `2026-12-20` | `v3.4.0` (`8876257`) | — | Git tag `v3.4.0` | Archived | Cloudflare launch config (`_headers`, `_redirects`, `wrangler.jsonc`), canonical SEO, `sitemap.xml`, `deploy-auraastudio.sh`. |

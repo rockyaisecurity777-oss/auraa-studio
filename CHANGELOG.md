@@ -13,6 +13,11 @@ All changes follow **Semantic Versioning** (`MAJOR.MINOR.PATCH`), matching our e
 
 ---
 
+## [v3.5.1] — 2026-12-21
+### Changed
+- **Replaced with Original Siddheshwara Emblem (`assets/siddheshwara-emblem.png`, 1254×1254 transparent RGBA PNG):** Swapped out the temporary generated Jyothi emblem (`siddheshwara-emblem.jpg`) for the exact original vibrant red/green/blue/yellow interlocking **S** Siddheshwara emblem (zero text/numbers/dates). Archived in `AURAA_STUDIO_MASTER_COLLECTIONS/07_Logo_And_Branding/siddheshwara-emblem.png`.
+- **Catchy 360° Revolving Animation (`@keyframes emblemSpin360`):** Removed `mix-blend-mode: screen` & circular crop so the true transparent PNG and crisp outlines shine against dark emerald with a golden glow. Applied smooth continuous 360° rotation across all 3 partner placements (`#partner`, `#visit-us`, footer) and both hero Jyothi pedestals (speeding up on hover), while keeping the two-sided glowing Jyothi flames and falling rotating emblems on the homepage hero.
+
 ## [v3.5.0] — 2026-12-21
 ### Added
 - **Sacred Siddheshwara Arts & Frames Emblem (`assets/siddheshwara-emblem.jpg`):** Vibrant gold/emerald/ruby brass deepa & lotus emblem on solid black (seamlessly blended with `mix-blend-mode: screen`), zero text/numbers/dates. Also archived in `AURAA_STUDIO_MASTER_COLLECTIONS/07_Logo_And_Branding/`.
